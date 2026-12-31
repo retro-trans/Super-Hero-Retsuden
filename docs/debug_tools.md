@@ -2,7 +2,7 @@
 
 Setup and packages: see [translating.md](translating.md). Three things are not in this repository:
 
-- `patch.py` uses a checkout of [retro-trans-tools](https://github.com/retro-trans/retro-trans-tools): set `RETRO_TRANS_TOOLS` to its folder.
+- `patch.py` and `release.py` use a checkout of [retro-trans-tools](https://github.com/retro-trans/retro-trans-tools): set `RETRO_TRANS_TOOLS` to its folder.
 - The emulator tools use a [headless Flycast](https://github.com/headless-emu/flycast/tree/headless): set `FLYCAST_DIR` to its folder. `start_emu.ps1` also
   needs pow's private `flycast-ai` helper scripts.
 - `work/playtests/` (reports, pictures, memory cards) and `work/source/` stay on pow's computer.
@@ -12,13 +12,14 @@ Setup and packages: see [translating.md](translating.md). Three things are not i
 | --- | --- |
 | `py -3.11 tools/setup.py` | checks and extracts the disc, exports the Japanese, restores the editable English; with `graphics` it draws the English pictures and the staff roll |
 | `py -3.11 tools/build.py` | builds `work/output/v<version>/` from the original tracks and the translation |
-| `py -3.11 tools/verify.py work/output/v0.1.2` | reads the disc back and compares every record |
-| `py -3.11 tools/fontsim.py check work/output/v0.1.2` | simulates the text from the disc: every glyph against the font file, every line against its window, 10 s. Run it after any change to font, widths or text |
+| `py -3.11 tools/verify.py work/output/v0.8.0` | reads the disc back and compares every record |
+| `py -3.11 tools/fontsim.py check work/output/v0.8.0` | simulates the text from the disc: every glyph against the font file, every line against its window, 10 s. Run it after any change to font, widths or text |
 | `py -3.11 tools/fontpairs.py BUILD LIST.json OUT` | compares game screenshots with the simulation, pixel by pixel; LIST holds [screenshot, font, line pitch, text] |
 | `py -3.11 tools/check_tr.py` | text checks: codes, letters, widths |
 | `py -3.11 tools/check_roundtrip.py` | unpacks and repacks the original archives: must be identical |
 | `py -3.11 tools/gfx.py check` | the same for textures |
-| `py -3.11 tools/patch.py work/output/v0.1.2` | makes the `.dcp` and proves it on a clean copy (GDI and CUE/BIN). Needs about 8 GB for a while; `--tmp DIR` uses another drive |
+| `py -3.11 tools/patch.py work/output/v0.8.0` | makes the `.dcp` and proves it on a clean copy (GDI and CUE/BIN). Needs about 8 GB for a while; `--tmp DIR` uses another drive |
+| `py -3.11 tools/release.py BUILD OUT --app Retro-Trans.exe` | makes the files of a release and tests them with Retro Trans Automatic. Needs 12 GB. Uploads nothing |
 | `py -3.11 tools/strip_jp.py` | writes the `*.en.json` copies that may be committed |
 
 ## Test discs

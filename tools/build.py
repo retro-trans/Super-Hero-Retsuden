@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import exe_text, far, gdrom, gfx, gfx_maps, image, layout, scn, script_text as st, vwf
 import numpy as np
 from PIL import Image
-ROOT = gdrom.ROOT; VERSION = "0.1.2"; D = ROOT + "/work/source/disc/"; TR = ROOT + "/work/translation/en/"
+ROOT = gdrom.ROOT; VERSION = "0.8.0"; D = ROOT + "/work/source/disc/"; TR = ROOT + "/work/translation/en/"
 
 # The game loads a script to 8CA18000 and the next buffer starts at 8CA38000 (128 KB). The buffer below is a pair of 64 KB
 # blocks (8C9F0000, 8CA00000), so the script can start at 8CA10000. The one literal that says so is at 8C02AC6C.

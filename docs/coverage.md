@@ -1,6 +1,6 @@
-# Coverage, v0.1.2
+# Coverage, v0.8.0
 
-Translation and play testing are counted separately.
+Translation and play testing are counted separately. The game in v0.8.0 is the same as in v0.1.2, byte for byte.
 
 ## Translation
 

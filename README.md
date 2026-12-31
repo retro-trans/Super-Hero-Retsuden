@@ -14,7 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** The current version is 0.1.2, which you can [build from your own disc](#translate-it). It covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Super-Hero-Retsuden/releases/tag/v0.8.0)**, the first public version. It covers:
 
 - All dialogue, choices and narration: 42,256 text records in 121 scripts.
 - Missions, items, moves, profiles and system messages: 895 strings in the program.
@@ -24,11 +24,18 @@ The parts that most need a player are listed under [Status](#status).
 
 ### Apply
 
-These are the disc and patch the project works with. The patch will be linked here when it is released.
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest):
+
+1. Keep your Japanese `.cue` and its three `.bin` tracks together in one folder. You need about 12 GB of free space while it works.
+2. Open **Automatic**, click **Refresh catalog** and select the `.cue`.
+3. Choose **Latest**, the format **GDI**, and a new output folder. Click **Patch**.
+4. Open the new `.gdi` in your emulator.
+
+To patch without the catalog, download the `.dcp` from the release and use the **DCP** tab with the same `.cue`.
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| Dreamcast | Japan (T20601M V1.005) | Disc dump with all three tracks, as CUE/BIN or GDI | `Super-Hero-Retsuden-English-v0.1.2.dcp` |
+| Dreamcast | Japan (T20601M V1.005) | Original `.cue` + three matching `.bin` tracks | `Super-Hero-Retsuden-English-v0.8.0.dcp` |
 
 Your tracks must match these values:
 
@@ -38,8 +45,8 @@ Your tracks must match these values:
 | Track 2 | 2,302,608 bytes | `1312a9ce85a306e731945dc0e97a047b2a7c6187` |
 | Track 3 | 1,185,760,800 bytes | `569e3d4253830dad13255b5d99ee96b6a5fc5002` |
 
-**Start the English game from a cold boot.** Emulator save states from another version keep the old program in memory. Memory card saves from
-0.1.0 and 0.1.1 work in 0.1.2. Saves from the Japanese version have not been tested.
+**Start the English game from a cold boot.** Emulator save states from another version keep the old program in memory. Saves from the
+Japanese version have not been tested, so back up your memory card first.
 
 ## Check the translation
 
@@ -62,8 +69,8 @@ py -3.11 tools/setup.py                        # check and extract the disc, res
 py -3.11 tools/setup.py graphics               # draw the English pictures and the staff roll, once
 #   edit work/translation/en/script/sNNN.txt
 py -3.11 tools/check_tr.py                     # check codes, letters and widths
-py -3.11 tools/build.py                        # build the disc in work/output/v0.1.2
-py -3.11 tools/verify.py work/output/v0.1.2    # read the disc back and check it
+py -3.11 tools/build.py                        # build the disc in work/output/v0.8.0
+py -3.11 tools/verify.py work/output/v0.8.0    # read the disc back and check it
 py -3.11 tools/strip_jp.py                     # save the edits in the files that git keeps
 ```
 
@@ -131,8 +138,8 @@ Testing used [Flycast](https://github.com/flyinghead/flycast).
 | Human proofreading | not started. The script has had three machine passes: accuracy, editing, proofreading |
 | Playtesting | partial, in Flycast only |
 
-**Played to the end in English:** missions 1 to 5, 13 and 107, with saving, loading, losing a battle and Game Over. Only mission 5 was
-finished on 0.1.2, the others on 0.1.0 or 0.1.1.
+**Played to the end in English:** missions 1 to 5, 13 and 107, with saving, loading, losing a battle and Game Over. Mission 5 was finished
+with the font of this release, the others on earlier test builds.
 
 **Not played yet:** all other missions, the real ending, one choice that appears inside a speech bubble, and anything on a real Dreamcast.
 The patch makes the main program larger, so tests on a console are especially welcome: [docs/formats.md](docs/formats.md) lists the risks.

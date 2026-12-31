@@ -1,10 +1,11 @@
 # Changelog
 
-## Repository (2026-12-31)
-No change to the game.
+## 0.8.0 (2026-12-31)
+First public release. The game is the same as 0.1.2, byte for byte.
 
+- The patch works with Retro Trans Automatic.
 - README, licenses and `docs/translating.md`.
-- New: `tools/setup.py` prepares a fresh copy of the repository from your own disc.
+- New: `tools/setup.py` prepares a fresh copy of the repository from your own disc. `tools/release.py` makes and tests the release files.
 - `tools/start_emu.ps1` finds Flycast through `FLYCAST_DIR`.
 
 ## 0.1.2 (2026-12-31)

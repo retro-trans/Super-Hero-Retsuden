@@ -34,8 +34,8 @@ def main():
         ip = [(tmp / x / "files/bootsector/IP.BIN").read_bytes() for x in "ab"]
         changed = sorted(n for n in A if A[n] != B[n]); say(f"{len(changed)} of {len(A)} files changed: " + " ".join(changed))
         raw = tmp / "raw.dcp"; dcp.run("build", dict(source=str(old), target=str(new), output=str(raw)), tmp / "c"); say("deltas built")
-        meta = dict(retro_trans_dcp=1, game_id="super-hero-retsuden-dreamcast", game_name="Tokusatsu Bouken Katsugeki Super Hero Retsuden",
-                    version=version, disc=1, source_version="original", target_version=version, source_tree_sha256=dcp.tree_hash(src["files"]),
+        meta = dict(retro_trans_dcp=1, game_id="super-hero-retsuden", game_name="Tokusatsu Bouken Katsugeki Super Hero Retsuden",
+                    version=version, package_ids=[dict(platform="Dreamcast", kind="product-id", id="T20601M")], disc=1, source_version="original", target_version=version, source_tree_sha256=dcp.tree_hash(src["files"]),
                     target_tree_sha256=dcp.tree_hash(dst["files"]), bootsector_invariant_sha256=dst["bootsector_invariant_sha256"])
         pack = out / f"Super-Hero-Retsuden-English-v{version}.dcp"; part = tmp / pack.name
         with zipfile.ZipFile(raw) as z, zipfile.ZipFile(part, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as w:

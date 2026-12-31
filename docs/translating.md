@@ -46,11 +46,11 @@ and the review steps in the [reviewer brief](reviewer_brief.md).
 
     $env:PYTHONUTF8 = 1
     py -3.11 tools/check_tr.py 4                     # codes, letters and widths of one script; no number = all
-    py -3.11 tools/build.py                          # the English disc, in work/output/v0.1.2
-    py -3.11 tools/verify.py work/output/v0.1.2      # reads the disc back and compares every record
-    py -3.11 tools/fontsim.py check work/output/v0.1.2    # every text against its window
+    py -3.11 tools/build.py                          # the English disc, in work/output/v0.8.0
+    py -3.11 tools/verify.py work/output/v0.8.0      # reads the disc back and compares every record
+    py -3.11 tools/fontsim.py check work/output/v0.8.0    # every text against its window
 
-The build is a playable `.cue` with its tracks. Built from unchanged text, Track 3 of 0.1.2 has the SHA-256
+The build is a playable `.cue` with its tracks. Built from unchanged text, Track 3 of 0.8.0 has the SHA-256
 `332543a62a7fde07a4dfe09b1b28201a84e77898e7adabc82b0b00a3a7b75e4e`. For a new version, change `VERSION` in `tools/build.py` first.
 `tools/patch.py` makes the `.dcp` patch and needs one more download: see [debug_tools.md](debug_tools.md).
 
