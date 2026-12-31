@@ -1,0 +1,110 @@
+{
+ "note": "640x480 pictures in work/ui/screens, from v0.1.0 and its test builds. Boxes are read off the pictures, to about 4 px.",
+ "screens": {
+  "dialogue_bubble": {
+   "box": {
+    "x": 299,
+    "y": 111,
+    "w": 289,
+    "h": 113
+   },
+   "text": "250 px x 3 lines, 28 px apart; the box moves with the speaker"
+  },
+  "choice_box_names": {
+   "box": {
+    "x": 31,
+    "y": 325,
+    "w": 571,
+    "h": 108
+   },
+   "text": "524 px x 3 lines; cursor cell 24 px"
+  },
+  "map_viewer_menu": {
+   "box": {
+    "x": 355,
+    "y": 104,
+    "w": 284,
+    "h": 305
+   },
+   "text": "240 px x 10 lines"
+  },
+  "case_briefing": {
+   "title": {
+    "x": 96,
+    "y": 73,
+    "w": 447,
+    "h": 37
+   },
+   "brief": {
+    "x": 60,
+    "y": 183,
+    "w": 520,
+    "h": 97
+   },
+   "goal": {
+    "x": 60,
+    "y": 343,
+    "w": 520,
+    "h": 24
+   }
+  },
+  "incoming_case": {
+   "brief": {
+    "x": 56,
+    "y": 158,
+    "w": 540,
+    "h": 110
+   },
+   "title": {
+    "x": 106,
+    "y": 389,
+    "w": 362,
+    "h": 32
+   }
+  },
+  "headquarters": {
+   "help": {
+    "x": 352,
+    "y": 273,
+    "w": 222,
+    "h": 126
+   }
+  },
+  "character_profile": {
+   "text": {
+    "x": 207,
+    "y": 40,
+    "w": 403,
+    "h": 304
+   },
+   "special": {
+    "x": 201,
+    "y": 357,
+    "w": 412,
+    "h": 77
+   }
+  },
+  "item_equip": {
+   "name": {
+    "x": 290,
+    "y": 78,
+    "w": 180,
+    "h": 24
+   },
+   "effect": {
+    "x": 290,
+    "y": 107,
+    "w": 270,
+    "h": 24
+   }
+  },
+  "case_title_card": {
+   "title": {
+    "x": 64,
+    "y": 150,
+    "w": 520,
+    "h": 136
+   }
+  }
+ }
+}

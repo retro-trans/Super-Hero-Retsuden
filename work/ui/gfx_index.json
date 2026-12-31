@@ -1,0 +1,982 @@
+{
+ "1": [
+  {"rect": [25, 192, 148, 213], "jp": "石森プロ・東映", "en": "ISHIMORI PRO · TOEI"}
+ ],
+ "2": [
+  {"rect": [0, 144, 73, 168], "jp": "熟練度", "en": "Mastery"},
+  {"rect": [0, 168, 96, 192], "jp": "連続攻撃", "en": "Combo"},
+  {"rect": [0, 192, 96, 216], "jp": "ノーダメージ", "en": "No Damage"},
+  {"rect": [163, 126, 222, 141], "jp": "熟練度", "en": "Mastery"},
+  {"rect": [163, 150, 222, 166], "jp": "倒した数", "en": "Defeated"},
+  {"rect": [163, 174, 222, 190], "jp": "連続攻撃", "en": "Combo"},
+  {"rect": [163, 198, 222, 214], "jp": "ノーダメージ", "en": "No Damage"}
+ ],
+ "3": [
+  {"rect": [1, 150, 92, 172], "jp": "キャラ変更", "en": "Change Hero"},
+  {"rect": [1, 176, 41, 197], "jp": "使用", "en": "Use"},
+  {"rect": [48, 176, 91, 197], "jp": "発動", "en": "Use"},
+  {"rect": [1, 224, 19, 244], "jp": "で", "en": ""},
+  {"rect": [81, 224, 141, 249], "jp": "ロジック", "en": "Logic"},
+  {"rect": [167, 131, 231, 153], "jp": "決定", "en": "Confirm"},
+  {"rect": [167, 155, 241, 179], "jp": "キャンセル", "en": "Cancel"},
+  {"rect": [144, 201, 251, 225], "jp": "リーダー選択", "en": "Select Leader"}
+ ],
+ "4": [
+  {"rect": [64, 162, 107, 183], "jp": "アイテム", "en": "Item"},
+  {"rect": [113, 162, 176, 184], "jp": "必殺技", "en": "Special"},
+  {"rect": [64, 186, 172, 209], "jp": "リーダー決定", "en": "Set Leader"},
+  {"rect": [24, 216, 256, 248], "jp": "リーダーを変更しました", "en": "Leader changed!"},
+  {"rect": [0, 169, 42, 201], "jp": "リーダーを変更しました", "en": "Leader changed!"}
+ ],
+ "9": [
+  {"rect": [39, 38, 309, 107], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"},
+  {"rect": [60, 146, 512, 186], "jp": "", "en": "As this is a game show version,"},
+  {"rect": [60, 192, 512, 232], "jp": "", "en": "play ends here for this time."},
+  {"rect": [50, 266, 316, 292], "jp": "", "en": "What new scheme is evil"},
+  {"rect": [50, 296, 316, 322], "jp": "", "en": "hatching?! And what villains"},
+  {"rect": [50, 326, 316, 352], "jp": "", "en": "lie in wait for the heroes"},
+  {"rect": [50, 356, 316, 382], "jp": "", "en": "next...?!"},
+  {"rect": [50, 384, 316, 410], "jp": "「スーパーヒーロー烈伝」", "en": "Super Hero Retsuden"},
+  {"rect": [50, 411, 316, 437], "jp": "", "en": "Look forward to the full game!!"}
+ ],
+ "10": [
+  {"rect": [0, 146, 88, 186], "jp": "", "en": "As this is a game show version,"},
+  {"rect": [0, 192, 88, 232], "jp": "", "en": "play ends here for this time."}
+ ],
+ "13": [
+  {"rect": [365, 288, 512, 328], "jp": "次回もおたのしみに", "en": "Look forward"},
+  {"rect": [379, 330, 512, 370], "jp": "", "en": "to the next"},
+  {"rect": [393, 372, 512, 412], "jp": "", "en": "time, too!"}
+ ],
+ "14": [
+  {"rect": [0, 288, 93, 328], "jp": "次回もおたのしみに", "en": "Look forward"},
+  {"rect": [0, 330, 93, 370], "jp": "", "en": "to the next"},
+  {"rect": [0, 372, 93, 412], "jp": "", "en": "time, too!"}
+ ],
+ "15": [
+  {"rect": [170, 112, 450, 188], "jp": "入電！！", "en": "INCOMING!!"},
+  {"rect": [150, 212, 470, 252], "jp": "疲れちゃっても", "en": "Even if you're worn out,"},
+  {"rect": [150, 252, 470, 292], "jp": "戦闘モードにょ", "en": "it's battle time!"}
+ ],
+ "16": [
+
+ ],
+ "17": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "Today, once again, the city seemed"},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "to be bathed in the light of peace."}
+ ],
+ "18": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "Today, once again, the city seemed"},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "to be bathed in the light of peace."}
+ ],
+ "19": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "But then..."}
+ ],
+ "20": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "But then..."}
+ ],
+ "21": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "Suddenly, a band of fiends appeared,"},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "bent on shattering that peace!"}
+ ],
+ "22": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "Suddenly, a band of fiends appeared,"},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "bent on shattering that peace!"}
+ ],
+ "23": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "Their name is..."},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "Shocker!!"}
+ ],
+ "24": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "Their name is..."},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "Shocker!!"}
+ ],
+ "25": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "Commanding vicious cyborgs, they are"},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "a dreaded secret society that"},
+  {"rect": [50, 438, 512, 465], "jp": "", "en": "plots to conquer the world!"}
+ ],
+ "26": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "Commanding vicious cyborgs, they are"},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "a dreaded secret society that"},
+  {"rect": [0, 438, 78, 465], "jp": "", "en": "plots to conquer the world!"}
+ ],
+ "27": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "Shocker's cyborgs hatch one wicked"},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "scheme after another, stretching out"},
+  {"rect": [50, 438, 512, 465], "jp": "", "en": "their evil hands toward the people."}
+ ],
+ "28": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "Shocker's cyborgs hatch one wicked"},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "scheme after another, stretching out"},
+  {"rect": [0, 438, 78, 465], "jp": "", "en": "their evil hands toward the people."}
+ ],
+ "29": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "But to crush their ambitions,"},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "the warriors of justice"},
+  {"rect": [50, 438, 512, 465], "jp": "", "en": "have now risen up!!"}
+ ],
+ "30": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "But to crush their ambitions,"},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "the warriors of justice"},
+  {"rect": [0, 438, 78, 465], "jp": "", "en": "have now risen up!!"}
+ ],
+ "31": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "His body remodeled by Shocker,"},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "the warrior of destiny, Kamen Rider!!"},
+  {"rect": [50, 438, 512, 465], "jp": "", "en": "And then..."}
+ ],
+ "32": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "His body remodeled by Shocker,"},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "the warrior of destiny, Kamen Rider!!"},
+  {"rect": [0, 438, 78, 465], "jp": "", "en": "And then..."}
+ ],
+ "33": [
+  {"rect": [50, 384, 512, 411], "jp": "", "en": "Sharing the same spirit of justice,"},
+  {"rect": [50, 411, 512, 438], "jp": "", "en": "the super heroes stand as one"},
+  {"rect": [50, 438, 512, 465], "jp": "", "en": "and challenge the forces of evil!!"}
+ ],
+ "34": [
+  {"rect": [0, 384, 78, 411], "jp": "", "en": "Sharing the same spirit of justice,"},
+  {"rect": [0, 411, 78, 438], "jp": "", "en": "the super heroes stand as one"},
+  {"rect": [0, 438, 78, 465], "jp": "", "en": "and challenge the forces of evil!!"}
+ ],
+ "35": [
+  {"rect": [50, 290, 268, 314], "jp": "", "en": "Curse them... So they mean to"},
+  {"rect": [50, 314, 268, 338], "jp": "", "en": "block our plans yet again..."},
+  {"rect": [50, 338, 268, 362], "jp": "", "en": "Next time, I will show them"},
+  {"rect": [50, 362, 268, 386], "jp": "", "en": "no mercy!"},
+  {"rect": [50, 386, 268, 410], "jp": "", "en": "Just you wait!!"}
+ ],
+ "36": [
+
+ ],
+ "37": [
+  {"rect": [39, 69, 512, 212], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "38": [
+  {"rect": [0, 69, 88, 212], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "39": [
+  {"rect": [85, 108, 512, 152], "jp": "ゲームをプレイするみなさんへ", "en": "To Everyone Playing This Game"},
+  {"rect": [55, 186, 512, 214], "jp": "", "en": "Super Hero Retsuden, which you are about to play,"},
+  {"rect": [55, 216, 512, 244], "jp": "", "en": "is a special version made for this Tokyo Game Show."},
+  {"rect": [55, 246, 512, 274], "jp": "", "en": "Parts of it differ from the version that will go on sale."},
+  {"rect": [55, 276, 512, 304], "jp": "", "en": "Thank you for your understanding."}
+ ],
+ "40": [
+  {"rect": [0, 108, 48, 152], "jp": "ゲームをプレイするみなさんへ", "en": "To Everyone Playing This Game"},
+  {"rect": [0, 186, 88, 214], "jp": "", "en": "Super Hero Retsuden, which you are about to play,"},
+  {"rect": [0, 216, 88, 244], "jp": "", "en": "is a special version made for this Tokyo Game Show."},
+  {"rect": [0, 246, 88, 274], "jp": "", "en": "Parts of it differ from the version that will go on sale."},
+  {"rect": [0, 276, 88, 304], "jp": "", "en": "Thank you for your understanding."}
+ ],
+ "46": [
+  {"rect": [2, 1, 168, 24], "jp": "アカレンジャー", "en": "Akarenger"},
+  {"rect": [9, 24, 144, 48], "jp": "ライダー１号", "en": "Rider 1"},
+  {"rect": [2, 48, 120, 72], "jp": "キカイダー", "en": "Kikaider"},
+  {"rect": [2, 72, 168, 96], "jp": "ライダーキック", "en": "Rider Kick"},
+  {"rect": [2, 96, 240, 120], "jp": "ゴレンジャーストーム", "en": "Gorenger Storm"},
+  {"rect": [0, 120, 142, 144], "jp": "デンジエンド", "en": "Electromagnetic End"}
+ ],
+ "47": [
+  {"rect": [1, 0, 121, 20], "jp": "回復薬", "en": "Recovery Med"},
+  {"rect": [1, 20, 121, 40], "jp": "超回復薬", "en": "Super Recovery Med"},
+  {"rect": [1, 40, 121, 60], "jp": "気力薬", "en": "Energy Med"},
+  {"rect": [1, 60, 121, 80], "jp": "超気力薬", "en": "Super Energy Med"},
+  {"rect": [1, 80, 121, 100], "jp": "カレーライス", "en": "Curry Rice"},
+  {"rect": [0, 100, 121, 120], "jp": "時限爆弾", "en": "Time Bomb"},
+  {"rect": [6, 124, 91, 148], "jp": "積極的", "en": "Aggressive"},
+  {"rect": [6, 156, 91, 180], "jp": "冷静", "en": "Calm"},
+  {"rect": [6, 188, 91, 212], "jp": "回避", "en": "Evasive"}
+ ],
+ "48": [
+  {"rect": [2, 0, 119, 20], "jp": "ライダー１号", "en": "Rider 1"},
+  {"rect": [2, 20, 117, 40], "jp": "ライダーＶ３", "en": "Rider V3"},
+  {"rect": [2, 40, 100, 60], "jp": "スカイゼル", "en": "Skyzel"},
+  {"rect": [2, 60, 99, 80], "jp": "イナズマン", "en": "Inazuman"},
+  {"rect": [2, 80, 100, 99], "jp": "変身忍者嵐", "en": "Ninja Arashi"}
+ ],
+ "72": [
+  {"rect": [35, 0, 218, 32], "jp": "ライダーキック", "en": "Rider Kick"},
+  {"rect": [10, 32, 248, 64], "jp": "ゴレンジャーストーム", "en": "Gorenger Storm"}
+ ],
+ "75": [
+  {"rect": [27, 29, 256, 150], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "76": [
+  {"rect": [24, 192, 147, 213], "jp": "石森プロ・東映", "en": "ISHIMORI PRO · TOEI"},
+  {"rect": [0, 29, 256, 150], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "77": [
+  {"rect": [74, 35, 246, 61], "jp": "ゲームスタート", "en": "Game Start"},
+  {"rect": [74, 163, 246, 189], "jp": "ゲームスタート", "en": "Game Start"},
+  {"rect": [74, 67, 246, 93], "jp": "キャラ図鑑", "en": "Character Index"},
+  {"rect": [74, 195, 246, 221], "jp": "キャラ図鑑", "en": "Character Index"},
+  {"rect": [74, 99, 246, 125], "jp": "オプション", "en": "Options"},
+  {"rect": [74, 227, 246, 253], "jp": "オプション", "en": "Options"},
+  {"rect": [0, 29, 36, 150], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "78": [
+  {"rect": [10, 35, 182, 61], "jp": "ゲームスタート", "en": "Game Start"},
+  {"rect": [10, 67, 182, 93], "jp": "キャラ図鑑", "en": "Character Index"},
+  {"rect": [10, 99, 182, 125], "jp": "オプション", "en": "Options"}
+ ],
+ "81": [
+  {"rect": [10, 6, 184, 58], "jp": "オプション", "en": "Options"},
+  {"rect": [26, 69, 137, 91], "jp": "設定変更", "en": "Change"},
+  {"rect": [49, 96, 113, 119], "jp": "終了", "en": "Exit"},
+  {"rect": [2, 122, 151, 151], "jp": "サウンド設定", "en": "Sound"},
+  {"rect": [2, 200, 180, 231], "jp": "ぷるぷるぱっく", "en": "Jump Pack"},
+  {"rect": [1, 152, 85, 176], "jp": "ステレオ", "en": "Stereo"},
+  {"rect": [93, 152, 173, 176], "jp": "モノラル", "en": "Mono"},
+  {"rect": [1, 176, 85, 200], "jp": "ステレオ", "en": "Stereo"},
+  {"rect": [93, 176, 173, 200], "jp": "モノラル", "en": "Mono"},
+  {"rect": [1, 231, 46, 256], "jp": "オン", "en": "On"},
+  {"rect": [50, 231, 95, 256], "jp": "オフ", "en": "Off"},
+  {"rect": [98, 231, 145, 256], "jp": "オン", "en": "On"},
+  {"rect": [148, 231, 192, 256], "jp": "オフ", "en": "Off"}
+ ],
+ "82": [
+  {"rect": [0, 0, 119, 32], "jp": "ボリューム", "en": "Volume"}
+ ],
+ "85": [
+  {"rect": [12, 6, 256, 56], "jp": "プレイヤーセレクト", "en": "Player Select"},
+  {"rect": [0, 70, 36, 120], "jp": "プレイヤーセレクト", "en": "Player Select"},
+  {"rect": [74, 113, 200, 135], "jp": "キャラ選択", "en": "Select Hero"},
+  {"rect": [24, 137, 91, 160], "jp": "決定", "en": "Confirm"},
+  {"rect": [118, 137, 244, 160], "jp": "キャンセル", "en": "Cancel"},
+  {"rect": [36, 166, 213, 196], "jp": "ライダー１号", "en": "Rider 1"},
+  {"rect": [36, 213, 213, 243], "jp": "キカイダー", "en": "Kikaider"}
+ ],
+ "86": [
+  {"rect": [36, 9, 217, 35], "jp": "アカレンジャー", "en": "Akarenger"}
+ ],
+ "87": [
+  {"rect": [3, 194, 220, 249], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "90": [
+  {"rect": [0, 206, 128, 256], "jp": "A", "en": "E"}
+ ],
+ "94": [
+  {"rect": [144, 129, 210, 153], "jp": "現リーダー", "en": "Leader"},
+  {"rect": [213, 128, 237, 153], "jp": "件", "en": ""},
+  {"rect": [1, 154, 66, 175], "jp": "解決数", "en": "Solved"},
+  {"rect": [66, 154, 256, 175], "jp": "が保存されていません", "en": "has not been saved."},
+  {"rect": [1, 177, 63, 199], "jp": "ファイル", "en": "File"},
+  {"rect": [65, 177, 219, 199], "jp": "セーブするエリア", "en": "Save Slot"},
+  {"rect": [224, 177, 249, 201], "jp": "枚", "en": ""},
+  {"rect": [1, 201, 62, 223], "jp": "仲間数", "en": "Allies"},
+  {"rect": [62, 201, 219, 223], "jp": "ロードするエリア", "en": "Load Slot"},
+  {"rect": [225, 202, 247, 224], "jp": "人", "en": ""},
+  {"rect": [1, 225, 79, 245], "jp": "セーブ日時", "en": "Saved On"},
+  {"rect": [81, 224, 234, 245], "jp": "を選んでください", "en": "Please select one"}
+ ],
+ "95": [
+  {"rect": [1, 194, 127, 222], "jp": "キャラカード", "en": "Character Cards"},
+  {"rect": [128, 195, 160, 221], "jp": "ファイルセーブ", "en": "FILE SAVE"},
+  {"rect": [128, 227, 160, 253], "jp": "ファイルロード", "en": "FILE LOAD"}
+ ],
+ "96": [
+  {"rect": [17, 195, 256, 221], "jp": "ファイルセーブ", "en": "FILE SAVE"},
+  {"rect": [17, 227, 256, 253], "jp": "ファイルロード", "en": "FILE LOAD"}
+ ],
+ "97": [
+  {"rect": [1, 0, 193, 24], "jp": "このままゲームを", "en": "Continue the game"},
+  {"rect": [201, 0, 247, 24], "jp": "はい", "en": "Yes"},
+  {"rect": [1, 24, 140, 48], "jp": "続けますか？", "en": "as it is?"},
+  {"rect": [153, 25, 224, 48], "jp": "いいえ", "en": "No"},
+  {"rect": [1, 49, 212, 71], "jp": "ファイルを上書きします。", "en": "The file will be overwritten."},
+  {"rect": [1, 73, 156, 95], "jp": "よろしいですか？", "en": "Is this OK?"},
+  {"rect": [165, 72, 237, 95], "jp": "ロード", "en": "Load"},
+  {"rect": [1, 96, 95, 119], "jp": "ただいま", "en": "File"},
+  {"rect": [96, 96, 184, 119], "jp": "中・・・", "en": "in progress..."},
+  {"rect": [196, 96, 253, 119], "jp": "しても", "en": "now?"},
+  {"rect": [1, 120, 178, 145], "jp": "が終了しました。", "en": "complete."},
+  {"rect": [179, 120, 254, 145], "jp": "セーブ", "en": "Save"},
+  {"rect": [5, 145, 207, 168], "jp": "メモリーカードが", "en": "The memory card"},
+  {"rect": [4, 168, 123, 193], "jp": "ありません", "en": "is not inserted."},
+  {"rect": [130, 170, 169, 192], "jp": "はい", "en": "Yes"},
+  {"rect": [130, 194, 188, 214], "jp": "いいえ", "en": "No"},
+  {"rect": [1, 193, 122, 214], "jp": "セーブを中止", "en": "Cancel saving"},
+  {"rect": [6, 215, 99, 236], "jp": "しますか？", "en": "now?"},
+  {"rect": [106, 214, 227, 236], "jp": "ロードを中止", "en": "Cancel loading"}
+ ],
+ "98": [
+  {"rect": [30, 17, 183, 40], "jp": "ここまでのファイルを", "en": "Save your progress"},
+  {"rect": [40, 41, 172, 64], "jp": "セーブしますか？", "en": "up to here?"},
+  {"rect": [77, 66, 138, 90], "jp": "はい", "en": "Yes"},
+  {"rect": [77, 89, 138, 112], "jp": "いいえ", "en": "No"},
+  {"rect": [1, 233, 255, 256], "jp": "メモリーカードを抜かないでください", "en": "Do not remove the memory card."}
+ ],
+ "99": [
+  {"rect": [42, 9, 187, 24], "jp": "Ｂボタンを押すと、", "en": "Press B to stop"},
+  {"rect": [42, 28, 96, 48], "jp": "ロード", "en": "loading"},
+  {"rect": [97, 28, 187, 48], "jp": "を中止して", "en": "and return"},
+  {"rect": [42, 50, 187, 68], "jp": "ゲームに戻ります。", "en": "to the game."},
+  {"rect": [0, 80, 56, 104], "jp": "セーブ", "en": "saving"},
+  {"rect": [1, 105, 207, 134], "jp": "メモリーカードの", "en": "Checking the"},
+  {"rect": [4, 135, 204, 167], "jp": "チェック中です", "en": "memory card..."},
+  {"rect": [26, 168, 158, 188], "jp": "メモリーカードが", "en": "Memory card is"},
+  {"rect": [1, 188, 201, 208], "jp": "セットされていません。", "en": "not inserted."},
+  {"rect": [46, 208, 178, 228], "jp": "メモリーカードが", "en": "Memory card is"},
+  {"rect": [1, 228, 224, 248], "jp": "フォーマットされていません", "en": "not formatted."}
+ ],
+ "100": [
+  {"rect": [25, 0, 156, 19], "jp": "メモリーカードの", "en": "The memory card"},
+  {"rect": [0, 20, 186, 40], "jp": "空き容量が足りません", "en": "has too few free blocks."},
+  {"rect": [9, 41, 233, 61], "jp": "「スーパーヒーロー烈伝」の", "en": "Super Hero Retsuden"},
+  {"rect": [1, 62, 239, 81], "jp": "ファイルセーブには、16ブロックの", "en": "needs 16 free blocks"},
+  {"rect": [28, 83, 203, 103], "jp": "空き容量が必要です。", "en": "to save its file."},
+  {"rect": [12, 105, 247, 123], "jp": "スタートボタンを押すとゲームは", "en": "Press START to begin the game,"},
+  {"rect": [20, 123, 239, 141], "jp": "開始されますが、このままでは", "en": "but if you play on like this"},
+  {"rect": [0, 141, 255, 160], "jp": "途中、ファイルセーブができません。", "en": "you will not be able to save."},
+  {"rect": [13, 161, 197, 177], "jp": "※ファイルをセーブするには", "en": "* To save, insert a memory card"},
+  {"rect": [12, 177, 197, 193], "jp": "空き容量が16ブロック以上の", "en": "with 16 or more free blocks"},
+  {"rect": [46, 193, 162, 209], "jp": "フォーマット済みの", "en": "that is formatted"},
+  {"rect": [0, 209, 207, 225], "jp": "メモリーカードをセットしてください", "en": "in the controller."},
+  {"rect": [5, 225, 254, 247], "jp": "データファイルをロードせずに、", "en": "Without loading a data file,"}
+ ],
+ "101": [
+  {"rect": [1, 2, 192, 20], "jp": "「スーパーヒーロー烈伝」の", "en": "Super Hero Retsuden"},
+  {"rect": [6, 20, 188, 39], "jp": "ファイルを確認しました。", "en": "file found."},
+  {"rect": [21, 40, 212, 59], "jp": "「スーパーヒーロー烈伝」の", "en": "Super Hero Retsuden"},
+  {"rect": [0, 59, 232, 77], "jp": "ファイルは見つかりませんでした。", "en": "file was not found."},
+  {"rect": [3, 77, 232, 95], "jp": "新規にゲームを開始します。", "en": "A new game will begin."},
+  {"rect": [5, 97, 249, 119], "jp": "メモリーカードが壊れています。", "en": "The memory card is damaged."},
+  {"rect": [24, 123, 236, 144], "jp": "「スーパーヒーロー烈伝」の", "en": "Super Hero Retsuden"},
+  {"rect": [6, 144, 250, 164], "jp": "ファイルデータが壊れています。", "en": "file data is damaged."},
+  {"rect": [4, 172, 247, 193], "jp": "そのためファイルを読み込む", "en": "Therefore the file could"},
+  {"rect": [22, 193, 234, 213], "jp": "ことができませんでした。", "en": "not be loaded."},
+  {"rect": [3, 217, 252, 240], "jp": "新規にゲームを開始します。", "en": "A new game will begin."}
+ ],
+ "102": [
+  {"rect": [10, 6, 116, 58], "jp": "事件", "en": "Case"},
+  {"rect": [112, 22, 184, 57], "jp": "一覧", "en": "List"},
+  {"rect": [6, 102, 124, 137], "jp": "解決済", "en": "SOLVED"},
+  {"rect": [132, 102, 252, 137], "jp": "未解決", "en": "UNSOLVED"},
+  {"rect": [24, 145, 89, 168], "jp": "選択", "en": "Select"},
+  {"rect": [120, 145, 176, 168], "jp": "戻る", "en": "Back"},
+  {"rect": [24, 169, 89, 192], "jp": "詳細", "en": "View"},
+  {"rect": [43, 192, 89, 216], "jp": "表示", "en": "Info"},
+  {"rect": [120, 169, 176, 192], "jp": "ファイル", "en": "Sort"},
+  {"rect": [146, 192, 176, 209], "jp": "ソート", "en": "Files"},
+  {"rect": [181, 152, 234, 171], "jp": "未解決", "en": "Unsolved"},
+  {"rect": [181, 171, 232, 191], "jp": "優先順", "en": "First"},
+  {"rect": [181, 207, 234, 226], "jp": "事件", "en": "By Case"},
+  {"rect": [181, 227, 232, 246], "jp": "ID順", "en": "ID"}
+ ],
+ "103": [
+  {"rect": [145, 56, 209, 77], "jp": "事件ID", "en": "Case ID"}
+ ],
+ "104": [
+  {"rect": [31, 5, 124, 28], "jp": "で出動決定", "en": "Sortie"},
+  {"rect": [154, 5, 252, 28], "jp": "で一覧へ戻る", "en": "Back to List"},
+  {"rect": [31, 37, 124, 60], "jp": "で出動決定", "en": "Sortie"},
+  {"rect": [154, 37, 252, 60], "jp": "で一覧へ戻る", "en": "Back to List"},
+  {"rect": [0, 89, 76, 113], "jp": "事件ID", "en": "Case ID"},
+  {"rect": [76, 89, 121, 113], "jp": "説明", "en": "Brief"},
+  {"rect": [121, 89, 167, 113], "jp": "目的", "en": "Goal"}
+ ],
+ "108": [
+  {"rect": [135, 9, 234, 55], "jp": "入電", "en": "INCOMING"},
+  {"rect": [39, 65, 208, 90], "jp": "新たな司令ファイル", "en": "A new order file"},
+  {"rect": [44, 90, 203, 113], "jp": "が追加されました！", "en": "has been added!"}
+ ],
+ "109": [
+  {"rect": [13, 9, 111, 55], "jp": "入電", "en": "INCOMING"},
+  {"rect": [127, 40, 215, 59], "jp": "事件タイトル", "en": "Case Title"}
+ ],
+ "110": [
+  {"rect": [8, 6, 116, 58], "jp": "解決済", "en": "Case"},
+  {"rect": [108, 26, 186, 58], "jp": "事件簿", "en": "Files"}
+ ],
+ "113": [
+  {"rect": [8, 5, 184, 58], "jp": "パーティ編成", "en": "Party"},
+  {"rect": [2, 130, 207, 161], "jp": "出動するヒーローを", "en": "Choose the heroes"},
+  {"rect": [2, 161, 206, 192], "jp": "選抜してください", "en": "for this mission"}
+ ],
+ "114": [
+  {"rect": [241, 7, 256, 27], "jp": "L・Rで", "en": "L·R"},
+  {"rect": [0, 55, 38, 75], "jp": "L・Rで", "en": "L·R"},
+  {"rect": [240, 27, 256, 44], "jp": "ページ変更", "en": "Change Page"},
+  {"rect": [0, 75, 58, 92], "jp": "ページ変更", "en": "Change Page"},
+  {"rect": [33, 162, 95, 185], "jp": "登録", "en": "Add"},
+  {"rect": [24, 187, 96, 210], "jp": "キャンセル", "en": "Cancel"},
+  {"rect": [39, 211, 95, 235], "jp": "パーティ", "en": "Confirm"},
+  {"rect": [48, 236, 95, 256], "jp": "決定", "en": "Party"},
+  {"rect": [194, 100, 256, 118], "jp": "リーダー", "en": "Leader"},
+  {"rect": [152, 175, 218, 201], "jp": "はい", "en": "Yes"},
+  {"rect": [152, 202, 218, 228], "jp": "いいえ", "en": "No"}
+ ],
+ "115": [
+  {"rect": [14, 7, 85, 42], "jp": "この", "en": "Is this"},
+  {"rect": [95, 7, 214, 42], "jp": "ヒーロー", "en": "Hero"},
+  {"rect": [3, 54, 200, 90], "jp": "でOKですか？", "en": "OK?"},
+  {"rect": [2, 102, 126, 138], "jp": "メンバー", "en": "Party"},
+  {"rect": [22, 149, 235, 179], "jp": "キャラデータ読み込み中", "en": "Loading hero data..."},
+  {"rect": [1, 186, 48, 203], "jp": "シナリオ", "en": "Story"},
+  {"rect": [96, 183, 121, 208], "jp": "人", "en": ""},
+  {"rect": [121, 183, 168, 208], "jp": "以上", "en": "min."},
+  {"rect": [168, 183, 215, 207], "jp": "以下", "en": "max."},
+  {"rect": [96, 208, 144, 232], "jp": "固定", "en": "fixed"},
+  {"rect": [145, 208, 192, 232], "jp": "まで", "en": "max."}
+ ],
+ "116": [
+  {"rect": [9, 10, 156, 32], "jp": "パーティ指定人数", "en": "Party Size"}
+ ],
+ "117": [
+  {"rect": [14, 6, 112, 58], "jp": "アイテム", "en": "Item"},
+  {"rect": [100, 24, 185, 58], "jp": "装備", "en": "Equip"},
+  {"rect": [34, 66, 138, 89], "jp": "アイテム選択", "en": "Select Item"},
+  {"rect": [167, 66, 231, 89], "jp": "決定", "en": "Confirm"},
+  {"rect": [46, 95, 138, 118], "jp": "キャラ変更", "en": "Change Hero"},
+  {"rect": [167, 95, 241, 118], "jp": "キャンセル", "en": "Cancel"},
+  {"rect": [9, 123, 138, 145], "jp": "ストックアイテム", "en": "Stock Items"},
+  {"rect": [155, 122, 255, 145], "jp": "アイテム所持数", "en": "Items Held"}
+ ],
+ "118": [
+  {"rect": [8, 8, 30, 27], "jp": "個", "en": ""},
+  {"rect": [2, 136, 234, 158], "jp": "体力が50回復します。", "en": "Restores 50 HP."},
+  {"rect": [2, 164, 234, 186], "jp": "体力が最高値まで回復します。", "en": "Fully restores HP."},
+  {"rect": [2, 192, 234, 214], "jp": "気力が3回復します。", "en": "Restores 3 Energy."},
+  {"rect": [2, 220, 234, 242], "jp": "気力が最高値まで回復します。", "en": "Fully restores Energy."},
+  {"rect": [197, 3, 255, 25], "jp": "出動", "en": "Sortie"}
+ ],
+ "119": [
+  {"rect": [2, 2, 236, 14], "jp": "体力が最高値まで回復します。", "en": "Fully restores HP."},
+  {"rect": [2, 14, 236, 26], "jp": "（キレンジャーのみ、体力・気力とも最高値まで回復）", "en": "(Kirenger: also fully restores Energy.)"}
+ ],
+ "120": [
+  {"rect": [0, 0, 80, 20], "jp": "ライダー１号", "en": "Rider 1"},
+  {"rect": [80, 0, 160, 20], "jp": "ライダー２号", "en": "Rider 2"},
+  {"rect": [160, 0, 240, 20], "jp": "キカイダー", "en": "Kikaider"},
+  {"rect": [0, 20, 80, 40], "jp": "アカレンジャー", "en": "Akarenger"},
+  {"rect": [80, 20, 160, 40], "jp": "アオレンジャー", "en": "Aorenger"},
+  {"rect": [160, 20, 240, 40], "jp": "キレンジャー", "en": "Kirenger"},
+  {"rect": [0, 40, 80, 60], "jp": "モモレンジャー", "en": "Momorenger"},
+  {"rect": [80, 40, 160, 60], "jp": "ミドレンジャー", "en": "Midorenger"},
+  {"rect": [160, 40, 240, 60], "jp": "ライダーＶ３", "en": "Rider V3"},
+  {"rect": [0, 60, 80, 80], "jp": "ライダーマン", "en": "Riderman"},
+  {"rect": [80, 60, 160, 80], "jp": "キカイダー０１", "en": "Kikaider 01"},
+  {"rect": [160, 60, 240, 80], "jp": "スペードエース", "en": "Spade Ace"},
+  {"rect": [0, 80, 80, 100], "jp": "ダイヤジャック", "en": "Dia Jack"},
+  {"rect": [80, 80, 160, 100], "jp": "ハートクイン", "en": "Heart Queen"},
+  {"rect": [160, 80, 240, 100], "jp": "クローバーキング", "en": "Clover King"},
+  {"rect": [0, 100, 80, 120], "jp": "ビッグワン", "en": "Big One"},
+  {"rect": [80, 100, 160, 120], "jp": "仮面ライダーＸ", "en": "Kamen Rider X"},
+  {"rect": [160, 100, 240, 120], "jp": "スカイゼル", "en": "Skyzel"},
+  {"rect": [0, 120, 80, 140], "jp": "グランゼル", "en": "Grounzel"},
+  {"rect": [80, 120, 160, 140], "jp": "サナギマン", "en": "Sanagiman"},
+  {"rect": [160, 120, 240, 140], "jp": "イナズマン", "en": "Inazuman"},
+  {"rect": [0, 140, 80, 160], "jp": "イナズマンＦ", "en": "Inazuman F"},
+  {"rect": [80, 140, 160, 160], "jp": "アマゾン", "en": "Amazon"},
+  {"rect": [160, 140, 240, 160], "jp": "変身忍者嵐", "en": "Ninja Arashi"},
+  {"rect": [0, 160, 80, 180], "jp": "月の輪", "en": "Tsukinowa"},
+  {"rect": [80, 160, 160, 180], "jp": "スカイライダー", "en": "Skyrider"},
+  {"rect": [160, 160, 240, 180], "jp": "ロボット刑事Ｋ", "en": "Robot Keiji K"},
+  {"rect": [0, 180, 80, 200], "jp": "パワーアップＫ", "en": "Power-Up K"},
+  {"rect": [80, 180, 160, 200], "jp": "ストロンガー", "en": "Stronger"},
+  {"rect": [160, 180, 240, 200], "jp": "タックル", "en": "Tackle"},
+  {"rect": [0, 200, 80, 220], "jp": "スーパー１", "en": "Super-1"},
+  {"rect": [80, 200, 160, 220], "jp": "ライダーＢＬＡＣＫ", "en": "Rider Black"},
+  {"rect": [160, 200, 240, 220], "jp": "ＢＬＡＣＫＲＸ", "en": "Black RX"},
+  {"rect": [0, 220, 80, 240], "jp": "バイオライダー", "en": "Bio Rider"},
+  {"rect": [80, 220, 160, 240], "jp": "ロボライダー", "en": "Robo Rider"},
+  {"rect": [160, 220, 240, 240], "jp": "ロボコン", "en": "Robocon"}
+ ],
+ "121": [
+  {"rect": [0, 0, 80, 20], "jp": "マシンマン", "en": "Machineman"},
+  {"rect": [80, 0, 160, 20], "jp": "ポワトリン", "en": "Poitrine"},
+  {"rect": [160, 0, 240, 20], "jp": "ライダーＺＸ", "en": "Rider ZX"},
+  {"rect": [0, 20, 80, 40], "jp": "デスパー兵士", "en": "Desper Soldier"},
+  {"rect": [80, 20, 160, 40], "jp": "クライマー", "en": "Crimer"},
+  {"rect": [160, 20, 240, 40], "jp": "ドグマファイター", "en": "Dogma Fighter"},
+  {"rect": [0, 40, 80, 60], "jp": "黒ジューシャ", "en": "Black Follower"},
+  {"rect": [80, 40, 160, 60], "jp": "バラバンバラ", "en": "Bara Banbara"},
+  {"rect": [160, 40, 240, 60], "jp": "ガラガランダ", "en": "Garagaranda"},
+  {"rect": [0, 60, 80, 80], "jp": "モグラ獣人", "en": "Mole Beastman"},
+  {"rect": [80, 60, 160, 80], "jp": "クジラ怪人", "en": "Whale Mutant"},
+  {"rect": [160, 60, 240, 80], "jp": "タイガーロイド", "en": "Tiger-Roid"},
+  {"rect": [0, 80, 80, 100], "jp": "百目タイタン", "en": "Hundred-Eyed Titan"},
+  {"rect": [80, 80, 160, 100], "jp": "ギルハカイダー", "en": "Gill Hakaider"},
+  {"rect": [160, 80, 240, 100], "jp": "ナナツマン", "en": "Nanatsuman"},
+  {"rect": [0, 100, 80, 120], "jp": "タンクーダ", "en": "Tankuda"},
+  {"rect": [80, 100, 160, 120], "jp": "にせライダー", "en": "Fake Rider"},
+  {"rect": [160, 100, 240, 120], "jp": "シャドームーン", "en": "Shadow Moon"},
+  {"rect": [0, 120, 80, 140], "jp": "カメバズーカ", "en": "Kamebazooka"},
+  {"rect": [80, 120, 160, 140], "jp": "Ｇシャドウ", "en": "G Shadow"},
+  {"rect": [160, 120, 240, 140], "jp": "ハカイダー", "en": "Hakaider"},
+  {"rect": [0, 140, 80, 160], "jp": "アポロガイスト", "en": "Apollo Geist"},
+  {"rect": [80, 140, 160, 160], "jp": "ビジンダー", "en": "Bijinder"},
+  {"rect": [160, 140, 240, 160], "jp": "ワルダー", "en": "Waruder"},
+  {"rect": [0, 160, 80, 180], "jp": "火炎ファイター", "en": "Flame Fighter"},
+  {"rect": [80, 160, 160, 180], "jp": "黄金ジャガー", "en": "Golden Jaguar"},
+  {"rect": [160, 160, 240, 180], "jp": "日輪仮面", "en": "Sun Halo Mask"}
+ ],
+ "125": [
+  {"rect": [0, 0, 165, 32], "jp": "ライダーキック", "en": "Rider Kick"},
+  {"rect": [0, 32, 244, 64], "jp": "ライダーダブルキック", "en": "Rider Double Kick"},
+  {"rect": [0, 64, 165, 96], "jp": "ライダーキック", "en": "Rider Kick"},
+  {"rect": [0, 96, 142, 128], "jp": "デンジエンド", "en": "Electromagnetic End"},
+  {"rect": [0, 128, 250, 160], "jp": "ダブルキカイダーアタック", "en": "Dbl. Kikaider Attack"},
+  {"rect": [0, 160, 228, 192], "jp": "ゴレンジャーストーム", "en": "Gorenger Storm"},
+  {"rect": [0, 192, 112, 224], "jp": "トリプルＺ", "en": "Triple Z"},
+  {"rect": [0, 224, 142, 256], "jp": "Ｖ３ホッパー", "en": "V3 Hopper"}
+ ],
+ "126": [
+  {"rect": [0, 0, 187, 32], "jp": "ブラストレーザー", "en": "Blast Laser"},
+  {"rect": [0, 32, 205, 64], "jp": "ジャッカーコバック", "en": "JAKQ Covack"},
+  {"rect": [0, 64, 172, 96], "jp": "ビッグボンバー", "en": "Big Bomber"},
+  {"rect": [0, 96, 149, 128], "jp": "Ｘ二段キック", "en": "X Two-Step Kick"},
+  {"rect": [0, 128, 209, 160], "jp": "スカイジェット変形", "en": "Skyjet Transform"},
+  {"rect": [0, 160, 99, 192], "jp": "レーダー", "en": "Radar"},
+  {"rect": [0, 192, 177, 224], "jp": "グランカー変形", "en": "Grancar Transform"},
+  {"rect": [0, 224, 113, 256], "jp": "超力招来", "en": "Choriki Shorai"}
+ ],
+ "127": [
+  {"rect": [0, 0, 245, 32], "jp": "ゼーバーイナズマンＦ", "en": "Zeber Inazuman Flash"},
+  {"rect": [0, 32, 87, 64], "jp": "大切断", "en": "Wild Slash"},
+  {"rect": [0, 64, 134, 96], "jp": "秘剣影写し", "en": "Secret: Shadow Copy"},
+  {"rect": [0, 96, 166, 128], "jp": "嵐兄弟合体技", "en": "Arashi Bros. Combo"},
+  {"rect": [0, 128, 222, 160], "jp": "大回転スカイキック", "en": "Revolving Sky Kick"},
+  {"rect": [0, 160, 140, 192], "jp": "頭部破壊砲", "en": "Head Cannon"},
+  {"rect": [0, 192, 231, 224], "jp": "ストロンガー電キック", "en": "Stronger Electro Kick"},
+  {"rect": [0, 224, 204, 256], "jp": "ウルトラサイクロン", "en": "Ultra Cyclone"}
+ ],
+ "128": [
+  {"rect": [0, 0, 141, 32], "jp": "エレキハンド", "en": "Elec Hand"},
+  {"rect": [0, 32, 165, 64], "jp": "レーダーハンド", "en": "Radar Hand"},
+  {"rect": [0, 64, 165, 96], "jp": "ライダーキック", "en": "Rider Kick"},
+  {"rect": [0, 96, 106, 128], "jp": "ロボ変身", "en": "Robo Henshin"},
+  {"rect": [0, 128, 134, 160], "jp": "バイオ変身", "en": "Bio Henshin"},
+  {"rect": [0, 160, 184, 192], "jp": "リボルクラッシュ", "en": "Revol Crash"},
+  {"rect": [0, 192, 190, 224], "jp": "スパークカッター", "en": "Spark Cutter"},
+  {"rect": [0, 224, 114, 256], "jp": "ゲル状化", "en": "Gel Form"}
+ ],
+ "129": [
+  {"rect": [0, 0, 139, 32], "jp": "ロボコンカー", "en": "Robocon Car"},
+  {"rect": [0, 32, 173, 64], "jp": "マシンサンダー", "en": "Machine Thunder"},
+  {"rect": [0, 64, 216, 96], "jp": "ポワトリンフラッシュ", "en": "Poitrine Flash"},
+  {"rect": [0, 96, 110, 128], "jp": "ＺＸキック", "en": "ZX Kick"},
+  {"rect": [0, 128, 85, 160], "jp": "三門砲", "en": "Triple Cannon"},
+  {"rect": [0, 160, 165, 192], "jp": "ライダーキック", "en": "Rider Kick"},
+  {"rect": [0, 192, 185, 224], "jp": "シャドーセイバー", "en": "Shadow Saber"},
+  {"rect": [0, 224, 169, 256], "jp": "トランプショット", "en": "Trump Shot"}
+ ],
+ "130": [
+  {"rect": [0, 0, 186, 32], "jp": "クロスハリケーン", "en": "Cross Hurricane"},
+  {"rect": [0, 32, 84, 64], "jp": "念動力", "en": "Telekinesis"},
+  {"rect": [0, 64, 59, 96], "jp": "強風", "en": "Gale"},
+  {"rect": [0, 96, 153, 128], "jp": "レーザー光線", "en": "Laser Beam"},
+  {"rect": [0, 128, 121, 160], "jp": "甲羅くずし", "en": "Shell Breaker"},
+  {"rect": [0, 160, 59, 192], "jp": "毒液", "en": "Venom"},
+  {"rect": [0, 192, 85, 224], "jp": "超念力", "en": "Super Psychokinesis"},
+  {"rect": [0, 224, 140, 256], "jp": "大火炎放射", "en": "Great Flamethrower"}
+ ],
+ "131": [
+  {"rect": [0, 0, 86, 32], "jp": "悪魔笛", "en": "Devil's Flute"},
+  {"rect": [0, 32, 181, 64], "jp": "黒十字スパーク", "en": "Black Cross Spark"}
+ ],
+ "232": [
+  {"rect": [24, 62, 280, 122], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "233": [
+
+ ],
+ "234": [
+  {"rect": [30, 368, 318, 434], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "235": [
+
+ ],
+ "236": [
+  {"rect": [271, 247, 512, 323], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "237": [
+  {"rect": [0, 247, 90, 323], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "238": [
+  {"rect": [290, 44, 512, 117], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "239": [
+  {"rect": [0, 44, 93, 117], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "240": [
+  {"rect": [40, 40, 280, 97], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "241": [
+
+ ],
+ "242": [
+  {"rect": [85, 334, 512, 432], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "243": [
+  {"rect": [0, 334, 41, 432], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "244": [
+  {"rect": [374, 384, 512, 440], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "245": [
+  {"rect": [0, 384, 108, 440], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "246": [
+  {"rect": [344, 385, 512, 437], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "247": [
+  {"rect": [0, 385, 98, 437], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "248": [
+  {"rect": [255, 322, 512, 393], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "249": [
+  {"rect": [0, 322, 81, 393], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "250": [
+  {"rect": [61, 366, 365, 429], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "251": [
+
+ ],
+ "252": [
+  {"rect": [17, 38, 329, 103], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "253": [
+
+ ],
+ "254": [
+  {"rect": [346, 39, 512, 90], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "255": [
+  {"rect": [0, 39, 74, 90], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "256": [
+  {"rect": [19, 42, 347, 111], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "257": [
+
+ ],
+ "258": [
+  {"rect": [15, 70, 265, 122], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "259": [
+
+ ],
+ "260": [
+  {"rect": [160, 366, 480, 433], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "261": [
+
+ ],
+ "262": [
+  {"rect": [176, 372, 464, 433], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "263": [
+
+ ],
+ "264": [
+  {"rect": [16, 253, 346, 323], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "265": [
+
+ ],
+ "266": [
+  {"rect": [403, 47, 512, 92], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "267": [
+  {"rect": [0, 47, 105, 92], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "268": [
+  {"rect": [341, 116, 512, 174], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "269": [
+  {"rect": [0, 116, 103, 174], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "270": [
+  {"rect": [86, 39, 512, 138], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "271": [
+  {"rect": [0, 39, 42, 138], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "272": [
+  {"rect": [117, 351, 512, 437], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "273": [
+  {"rect": [0, 351, 9, 437], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "274": [
+  {"rect": [130, 352, 508, 431], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "275": [
+
+ ],
+ "276": [
+  {"rect": [25, 373, 263, 423], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "277": [
+
+ ],
+ "278": [
+  {"rect": [17, 210, 299, 269], "jp": "特撮冒険活劇 スーパーヒーロー烈伝", "en": "Tokusatsu Adventure SUPER HERO RETSUDEN"}
+ ],
+ "279": [
+
+ ],
+ "282": [
+  {"rect": [8, 4, 186, 36], "jp": "キャラクター", "en": "Character"},
+  {"rect": [84, 28, 186, 59], "jp": "図鑑", "en": "Index"},
+  {"rect": [26, 113, 256, 143], "jp": "キャラクターを選択してください", "en": "Select a character"},
+  {"rect": [0, 193, 75, 223], "jp": "キャラクターを選択してください", "en": "Select a character"}
+ ],
+ "283": [
+  {"rect": [27, 69, 122, 92], "jp": "キャラ選択", "en": "Select"},
+  {"rect": [151, 69, 215, 92], "jp": "決定", "en": "Confirm"},
+  {"rect": [27, 97, 178, 121], "jp": "図鑑モード終了", "en": "Exit Index"}
+ ],
+ "284": [
+  {"rect": [0, 1, 168, 36], "jp": "キャラクター", "en": "Character"},
+  {"rect": [10, 36, 168, 70], "jp": "解説", "en": "Profile"},
+  {"rect": [169, 3, 240, 29], "jp": "必殺技", "en": "Special"},
+  {"rect": [169, 29, 240, 46], "jp": "（ゲーム中）", "en": "(in game)"},
+  {"rect": [27, 72, 149, 96], "jp": "必殺技選択", "en": "Select Special"},
+  {"rect": [27, 96, 149, 120], "jp": "必殺技再生", "en": "View Special"},
+  {"rect": [27, 120, 149, 144], "jp": "全キャラ選択", "en": "Back to"},
+  {"rect": [6, 145, 66, 168], "jp": "へ戻る", "en": "Index"},
+  {"rect": [52, 169, 73, 192], "jp": "で", "en": ""},
+  {"rect": [4, 192, 150, 216], "jp": "キャラクター変更", "en": "Change Character"}
+ ],
+ "285": [
+  {"rect": [34, 48, 203, 119], "jp": "キャラクター解説", "en": "Character Profile"},
+  {"rect": [224, 66, 512, 98], "jp": "", "en": "A Rider in black who battles Gorgom, the"},
+  {"rect": [224, 98, 512, 130], "jp": "", "en": "secret society that schemes to rule the"},
+  {"rect": [224, 130, 512, 162], "jp": "", "en": "Earth. He fights with the immense power"},
+  {"rect": [224, 162, 512, 194], "jp": "", "en": "of the Kingstone, the Stone of the Sun,"},
+  {"rect": [224, 194, 512, 226], "jp": "", "en": "set in his belt. His special moves are"},
+  {"rect": [224, 226, 512, 258], "jp": "", "en": "Rider Punch and Rider Kick. Gorgom"},
+  {"rect": [224, 258, 512, 290], "jp": "", "en": "knows him as \"Black Sun\"."},
+  {"rect": [36, 292, 192, 318], "jp": "ライダーBLACK", "en": "Rider Black"},
+  {"rect": [52, 356, 204, 380], "jp": "キャラクター変更", "en": "Change Character"},
+  {"rect": [76, 382, 204, 406], "jp": "全キャラ選択へ戻る", "en": "Back to Index"},
+  {"rect": [312, 364, 512, 396], "jp": "", "en": "Rider Punch"},
+  {"rect": [312, 397, 512, 429], "jp": "", "en": "Rider Kick"},
+  {"rect": [214, 364, 308, 396], "jp": "必殺技：", "en": "Special:"}
+ ],
+ "286": [
+  {"rect": [0, 66, 92, 98], "jp": "", "en": "A Rider in black who battles Gorgom, the"},
+  {"rect": [0, 98, 92, 130], "jp": "", "en": "secret society that schemes to rule the"},
+  {"rect": [0, 130, 92, 162], "jp": "", "en": "Earth. He fights with the immense power"},
+  {"rect": [0, 162, 92, 194], "jp": "", "en": "of the Kingstone, the Stone of the Sun,"},
+  {"rect": [0, 194, 92, 226], "jp": "", "en": "set in his belt. His special moves are"},
+  {"rect": [0, 226, 92, 258], "jp": "", "en": "Rider Punch and Rider Kick. Gorgom"},
+  {"rect": [0, 258, 92, 290], "jp": "", "en": "knows him as \"Black Sun\"."},
+  {"rect": [0, 364, 88, 396], "jp": "", "en": "Rider Punch"},
+  {"rect": [0, 397, 88, 429], "jp": "", "en": "Rider Kick"}
+ ],
+ "289": [
+  {"rect": [170, 44, 470, 120], "jp": "任務失敗", "en": "MISSION FAILED"},
+  {"rect": [60, 388, 512, 426], "jp": "戦力立て直しのため、一時本部に帰還せよ！", "en": "Regroup! Return to headquarters for now!"}
+ ],
+ "290": [
+  {"rect": [0, 388, 68, 426], "jp": "戦力立て直しのため、一時本部に帰還せよ！", "en": "Regroup! Return to headquarters for now!"}
+ ],
+ "291": [
+  {"rect": [28, 207, 488, 241], "jp": "", "en": "Checking the"},
+  {"rect": [28, 238, 488, 274], "jp": "", "en": "memory card..."},
+  {"rect": [28, 306, 488, 342], "jp": "", "en": "Do not remove the memory card."}
+ ],
+ "292": [
+  {"rect": [24, 211, 480, 241], "jp": "", "en": "Super Hero Retsuden"},
+  {"rect": [24, 238, 480, 268], "jp": "", "en": "file has been loaded."}
+ ],
+ "293": [
+  {"rect": [24, 184, 484, 214], "jp": "", "en": "Super Hero Retsuden"},
+  {"rect": [24, 212, 484, 242], "jp": "", "en": "file was not found."},
+  {"rect": [24, 240, 484, 268], "jp": "", "en": "Press START to"},
+  {"rect": [24, 267, 484, 295], "jp": "", "en": "begin a new game."}
+ ],
+ "294": [
+  {"rect": [24, 100, 488, 134], "jp": "", "en": "The memory card"},
+  {"rect": [24, 131, 488, 165], "jp": "", "en": "is not inserted."},
+  {"rect": [24, 174, 488, 204], "jp": "", "en": "Press START to begin the"},
+  {"rect": [24, 200, 488, 228], "jp": "", "en": "game, but if you play on"},
+  {"rect": [24, 225, 488, 253], "jp": "", "en": "like this, you will not"},
+  {"rect": [24, 250, 488, 278], "jp": "", "en": "be able to save."},
+  {"rect": [24, 300, 488, 328], "jp": "", "en": "* To save, please insert"},
+  {"rect": [24, 325, 488, 353], "jp": "", "en": "a memory card with at least"},
+  {"rect": [24, 350, 488, 378], "jp": "", "en": "16 free blocks."}
+ ],
+ "295": [
+  {"rect": [24, 100, 486, 134], "jp": "", "en": "The memory card"},
+  {"rect": [24, 131, 486, 165], "jp": "", "en": "is not formatted."},
+  {"rect": [24, 174, 486, 204], "jp": "", "en": "Press START to begin the"},
+  {"rect": [24, 200, 486, 228], "jp": "", "en": "game, but if you play on"},
+  {"rect": [24, 225, 486, 253], "jp": "", "en": "like this, you will not"},
+  {"rect": [24, 250, 486, 278], "jp": "", "en": "be able to save."},
+  {"rect": [24, 300, 486, 328], "jp": "", "en": "* To save, please insert"},
+  {"rect": [24, 325, 486, 353], "jp": "", "en": "a memory card that"},
+  {"rect": [24, 350, 486, 378], "jp": "", "en": "has been formatted."}
+ ],
+ "296": [
+  {"rect": [24, 77, 482, 109], "jp": "", "en": "The memory card"},
+  {"rect": [24, 106, 482, 140], "jp": "", "en": "has too few free blocks."},
+  {"rect": [24, 140, 482, 164], "jp": "", "en": "To save Super Hero Retsuden,"},
+  {"rect": [24, 161, 482, 187], "jp": "", "en": "16 free blocks are needed."},
+  {"rect": [24, 197, 482, 227], "jp": "", "en": "Press START to begin the"},
+  {"rect": [24, 223, 482, 251], "jp": "", "en": "game, but if you play on"},
+  {"rect": [24, 248, 482, 276], "jp": "", "en": "like this, you will not"},
+  {"rect": [24, 273, 482, 301], "jp": "", "en": "be able to save."},
+  {"rect": [24, 323, 482, 351], "jp": "", "en": "* To save, please insert"},
+  {"rect": [24, 348, 482, 376], "jp": "", "en": "a memory card with at least"},
+  {"rect": [24, 373, 482, 401], "jp": "", "en": "16 free blocks."}
+ ],
+ "297": [
+  {"rect": [24, 88, 486, 126], "jp": "", "en": "The memory card is damaged."},
+  {"rect": [24, 127, 486, 153], "jp": "", "en": "Therefore the file"},
+  {"rect": [24, 150, 486, 176], "jp": "", "en": "could not be loaded."},
+  {"rect": [24, 188, 486, 218], "jp": "", "en": "Press START to begin the"},
+  {"rect": [24, 214, 486, 242], "jp": "", "en": "game, but if you play on"},
+  {"rect": [24, 239, 486, 267], "jp": "", "en": "like this, you will not"},
+  {"rect": [24, 264, 486, 292], "jp": "", "en": "be able to save."},
+  {"rect": [24, 314, 486, 342], "jp": "", "en": "* To save, please insert"},
+  {"rect": [24, 339, 486, 367], "jp": "", "en": "a memory card with at least"},
+  {"rect": [24, 364, 486, 392], "jp": "", "en": "16 free blocks."}
+ ],
+ "298": [
+  {"rect": [24, 145, 488, 183], "jp": "", "en": "Super Hero Retsuden"},
+  {"rect": [24, 179, 488, 217], "jp": "", "en": "file data is damaged."},
+  {"rect": [24, 220, 488, 246], "jp": "", "en": "Therefore the file"},
+  {"rect": [24, 243, 488, 269], "jp": "", "en": "could not be loaded."},
+  {"rect": [24, 280, 488, 310], "jp": "", "en": "Press START to"},
+  {"rect": [24, 306, 488, 334], "jp": "", "en": "begin a new game."}
+ ],
+ "299": [
+  {"rect": [156, 140, 320, 209], "jp": "出撃！", "en": "SORTIE!"},
+  {"rect": [60, 263, 303, 307], "jp": "解決済事件簿", "en": "CASE FILES"},
+  {"rect": [374, 201, 512, 242], "jp": "ファイルロード", "en": "FILE LOAD"},
+  {"rect": [379, 81, 512, 126], "jp": "目撃リスト", "en": "SIGHTING LIST"}
+ ],
+ "300": [
+  {"rect": [0, 201, 60, 242], "jp": "ファイルロード", "en": "FILE LOAD"},
+  {"rect": [0, 81, 64, 126], "jp": "目撃リスト", "en": "SIGHTING LIST"}
+ ],
+ "301": [
+  {"rect": [6, 70, 170, 139], "jp": "出撃！", "en": "SORTIE!"},
+  {"rect": [6, 150, 170, 219], "jp": "出撃！", "en": "SORTIE!"},
+  {"rect": [8, 5, 186, 58], "jp": "作戦本部", "en": "Headquarters"}
+ ],
+ "302": [
+  {"rect": [8, 10, 251, 54], "jp": "解決済事件簿", "en": "CASE FILES"},
+  {"rect": [8, 74, 251, 118], "jp": "解決済事件簿", "en": "CASE FILES"},
+  {"rect": [3, 131, 201, 172], "jp": "ファイルロード", "en": "FILE LOAD"},
+  {"rect": [3, 187, 201, 228], "jp": "ファイルロード", "en": "FILE LOAD"}
+ ],
+ "303": [
+  {"rect": [6, 12, 203, 57], "jp": "目撃リスト", "en": "SIGHTING LIST"},
+  {"rect": [6, 76, 203, 121], "jp": "目撃リスト", "en": "SIGHTING LIST"},
+  {"rect": [25, 185, 87, 208], "jp": "選択", "en": "Select"},
+  {"rect": [25, 208, 87, 232], "jp": "決定", "en": "Confirm"},
+  {"rect": [0, 232, 88, 256], "jp": "悪の支配率", "en": "Evil's Control"}
+ ],
+ "304": [
+  {"rect": [5, 7, 205, 31], "jp": "出撃", "en": "Strange cases just keep"},
+  {"rect": [5, 32, 205, 56], "jp": "出撃", "en": "coming! Move out now,"},
+  {"rect": [5, 57, 205, 81], "jp": "出撃", "en": "heroes, and win back"},
+  {"rect": [5, 82, 205, 106], "jp": "出撃", "en": "peace for the city!!"},
+  {"rect": [5, 119, 205, 143], "jp": "図鑑", "en": "An index of the villains"},
+  {"rect": [5, 144, 205, 168], "jp": "図鑑", "en": "and heroes you have met"},
+  {"rect": [5, 169, 205, 193], "jp": "図鑑", "en": "and recruited in your"},
+  {"rect": [5, 194, 205, 218], "jp": "図鑑", "en": "cases so far!"}
+ ],
+ "305": [
+  {"rect": [5, 7, 205, 31], "jp": "事件簿", "en": "A list of the cases"},
+  {"rect": [5, 32, 205, 56], "jp": "事件簿", "en": "your heroes have"},
+  {"rect": [5, 57, 205, 81], "jp": "事件簿", "en": "solved so far."},
+  {"rect": [5, 119, 205, 143], "jp": "ロード", "en": "Load a saved"},
+  {"rect": [5, 144, 205, 168], "jp": "ロード", "en": "data file."}
+ ],
+ "306": [
+  {"rect": [5, 7, 205, 31], "jp": "終了", "en": "Quit the game."},
+  {"rect": [5, 32, 205, 56], "jp": "終了", "en": "A short rest for"},
+  {"rect": [5, 57, 205, 81], "jp": "終了", "en": "the heroes..."}
+ ],
+ "307": [
+  {"rect": [13, 9, 182, 34], "jp": "ゲームを終了します", "en": "Quit the game?"},
+  {"rect": [13, 34, 182, 58], "jp": "よろしいですか？", "en": "Are you sure?"},
+  {"rect": [73, 63, 145, 88], "jp": "はい", "en": "Yes"},
+  {"rect": [73, 90, 145, 115], "jp": "いいえ", "en": "No"},
+  {"rect": [22, 132, 256, 163], "jp": "まだ解決している事件がありません", "en": "No cases have been solved yet."},
+  {"rect": [0, 172, 126, 203], "jp": "まだ解決している事件がありません", "en": "No cases have been solved yet."}
+ ],
+ "308": [
+  {"rect": [4, 177, 256, 255], "jp": "悪の支配率", "en": "Evil's Control"}
+ ],
+ "309": [
+  {"rect": [0, 177, 138, 255], "jp": "悪の支配率", "en": "Evil's Control"}
+ ],
+ "314": [
+  {"rect": [28, 207, 488, 241], "jp": "", "en": "Checking the"},
+  {"rect": [28, 238, 488, 274], "jp": "", "en": "memory card..."},
+  {"rect": [28, 306, 488, 342], "jp": "", "en": "Do not remove the memory card."}
+ ],
+ "315": [
+  {"rect": [24, 213, 488, 255], "jp": "", "en": "Now"},
+  {"rect": [24, 255, 488, 299], "jp": "", "en": "saving..."}
+ ],
+ "316": [
+  {"rect": [24, 213, 488, 255], "jp": "", "en": "Save"},
+  {"rect": [24, 256, 488, 298], "jp": "", "en": "complete."}
+ ],
+ "317": [
+  {"rect": [36, 114, 488, 144], "jp": "", "en": "Super Hero Retsuden"},
+  {"rect": [36, 142, 488, 172], "jp": "", "en": "file was not found."},
+  {"rect": [36, 177, 488, 203], "jp": "", "en": "To save your progress,"},
+  {"rect": [36, 202, 488, 228], "jp": "", "en": "please reinsert the"},
+  {"rect": [36, 225, 488, 251], "jp": "", "en": "memory card that holds"},
+  {"rect": [36, 250, 488, 276], "jp": "", "en": "your Super Hero"},
+  {"rect": [36, 273, 488, 299], "jp": "", "en": "Retsuden file."},
+  {"rect": [36, 309, 488, 339], "jp": "", "en": "Press START to"},
+  {"rect": [36, 338, 488, 364], "jp": "", "en": "return to the title screen."}
+ ],
+ "318": [
+  {"rect": [24, 125, 482, 159], "jp": "", "en": "The memory card"},
+  {"rect": [24, 156, 482, 190], "jp": "", "en": "is not inserted."},
+  {"rect": [24, 191, 482, 217], "jp": "", "en": "To save your progress,"},
+  {"rect": [24, 216, 482, 242], "jp": "", "en": "please reinsert the"},
+  {"rect": [24, 239, 482, 265], "jp": "", "en": "memory card that holds"},
+  {"rect": [24, 264, 482, 290], "jp": "", "en": "your Super Hero"},
+  {"rect": [24, 287, 482, 313], "jp": "", "en": "Retsuden file."},
+  {"rect": [24, 343, 482, 373], "jp": "", "en": "Press START to"},
+  {"rect": [24, 372, 482, 398], "jp": "", "en": "return to the title screen."}
+ ],
+ "319": [
+  {"rect": [30, 143, 488, 181], "jp": "", "en": "Super Hero Retsuden"},
+  {"rect": [30, 177, 488, 215], "jp": "", "en": "file data is damaged."},
+  {"rect": [30, 217, 488, 243], "jp": "", "en": "Therefore the file"},
+  {"rect": [30, 241, 488, 267], "jp": "", "en": "could not be saved."},
+  {"rect": [30, 277, 488, 307], "jp": "", "en": "Press START to"},
+  {"rect": [30, 306, 488, 332], "jp": "", "en": "return to the title screen."}
+ ],
+ "320": [
+  {"rect": [24, 179, 484, 217], "jp": "", "en": "The memory card is damaged."},
+  {"rect": [24, 217, 484, 243], "jp": "", "en": "Therefore the file"},
+  {"rect": [24, 241, 484, 267], "jp": "", "en": "could not be saved."},
+  {"rect": [24, 277, 484, 307], "jp": "", "en": "Press START to"},
+  {"rect": [24, 306, 484, 332], "jp": "", "en": "return to the title screen."}
+ ],
+ "321": [
+  {"rect": [24, 198, 488, 238], "jp": "", "en": "The save has failed."},
+  {"rect": [24, 277, 488, 307], "jp": "", "en": "Press START to"},
+  {"rect": [24, 306, 488, 332], "jp": "", "en": "return to the title screen."}
+ ],
+ "322": [
+  {"rect": [32, 125, 488, 159], "jp": "", "en": "The memory card"},
+  {"rect": [32, 156, 488, 190], "jp": "", "en": "is not formatted."},
+  {"rect": [32, 191, 488, 217], "jp": "", "en": "To save your progress,"},
+  {"rect": [32, 216, 488, 242], "jp": "", "en": "please reinsert the"},
+  {"rect": [32, 239, 488, 265], "jp": "", "en": "memory card that holds"},
+  {"rect": [32, 264, 488, 290], "jp": "", "en": "your Super Hero"},
+  {"rect": [32, 287, 488, 313], "jp": "", "en": "Retsuden file."},
+  {"rect": [32, 343, 488, 373], "jp": "", "en": "Press START to"},
+  {"rect": [32, 372, 488, 398], "jp": "", "en": "return to the title screen."}
+ ]
+}

@@ -1,0 +1,31 @@
+# disc data, builds, saves and anything holding Japanese script text stays local
+*.bin
+*.cue
+*.gdi
+*.dcp
+/incoming/
+/work/source/
+/work/output/
+/work/emulator/
+/work/playtests/
+/work/translation/**/*.txt
+/work/translation/**/*.json
+!/work/translation/**/*.en.json
+/work/translation/**/review/
+
+# drawn from the disc by tools/setup.py graphics
+/work/translation/en/gfx/
+
+# pictures of the game: only the sheets named here are shared
+/work/ui/*
+!/work/ui/gfx_index.json
+!/work/ui/title_serif.json
+!/work/ui/screens.json
+!/work/ui/screens_labels.png
+!/work/ui/fusion/
+/work/ui/fusion/*
+!/work/ui/fusion/sim_glyphs.png
+!/work/ui/fusion/sim_tightest.png
+!/work/ui/fusion/sim_vs_game.png
+__pycache__/
+*.log

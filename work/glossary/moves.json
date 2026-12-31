@@ -1,0 +1,1367 @@
+[
+ {
+  "id": 0,
+  "jp": "ライダーパンチ",
+  "en": "Rider Punch",
+  "verified": true
+ },
+ {
+  "id": 1,
+  "jp": "ライダーパンチ",
+  "en": "Rider Punch",
+  "verified": true
+ },
+ {
+  "id": 2,
+  "jp": "ダブルチョップ",
+  "en": "Double Chop",
+  "verified": true
+ },
+ {
+  "id": 3,
+  "jp": "ヤリビュート",
+  "en": "Spear Bute",
+  "verified": false,
+  "note": "wiki: Spear Bute (Red Bute whip in spear form)"
+ },
+ {
+  "id": 4,
+  "jp": "ウルトラブルーチェリー",
+  "en": "Ultra Blue Cherry",
+  "verified": true
+ },
+ {
+  "id": 5,
+  "jp": "キーステッカー",
+  "en": "Ki Sticker",
+  "verified": true
+ },
+ {
+  "id": 6,
+  "jp": "イヤリング爆弾",
+  "en": "Earring Bomb",
+  "verified": true
+ },
+ {
+  "id": 7,
+  "jp": "ミドメラン",
+  "en": "Midomeran",
+  "verified": false,
+  "note": "sibling glossary spelling; RangerWiki has Midomerang"
+ },
+ {
+  "id": 8,
+  "jp": "Ｖ３キック",
+  "en": "V3 Kick",
+  "verified": true
+ },
+ {
+  "id": 9,
+  "jp": "パワーアーム",
+  "en": "Power Arm",
+  "verified": true
+ },
+ {
+  "id": 10,
+  "jp": "０１ドライバー",
+  "en": "01 Driver",
+  "verified": false
+ },
+ {
+  "id": 11,
+  "jp": "スペードアーツアトム撃ち",
+  "en": "Spade Arts Atom Shot",
+  "verified": false
+ },
+ {
+  "id": 12,
+  "jp": "ダイヤソードイナズマ斬り",
+  "en": "Dia Lightning Slash",
+  "verified": false,
+  "note": "full: Dia Sword Lightning Slash"
+ },
+ {
+  "id": 13,
+  "jp": "ハートキュート磁力パワー",
+  "en": "Heart Cute Magnet",
+  "verified": false,
+  "note": "dialogue: Heart Cute Magnet Power"
+ },
+ {
+  "id": 14,
+  "jp": "クラブメガトン",
+  "en": "Club Megaton",
+  "verified": true
+ },
+ {
+  "id": 15,
+  "jp": "超高速移動",
+  "en": "Super-Speed Move",
+  "verified": false
+ },
+ {
+  "id": 16,
+  "jp": "Ｘキック",
+  "en": "X Kick",
+  "verified": true
+ },
+ {
+  "id": 17,
+  "jp": "小型ミサイル",
+  "en": "Mini Missile",
+  "verified": false
+ },
+ {
+  "id": 18,
+  "jp": "グランパンチ",
+  "en": "Gran Punch",
+  "verified": false
+ },
+ {
+  "id": 19,
+  "jp": "連続パンチ",
+  "en": "Rapid Punches",
+  "verified": false
+ },
+ {
+  "id": 20,
+  "jp": "電撃チェスト",
+  "en": "Shock Chesto",
+  "verified": false,
+  "note": "chesto = Kyushu battle cry, not the body part"
+ },
+ {
+  "id": 21,
+  "jp": "電撃チェスト",
+  "en": "Shock Chesto",
+  "verified": false,
+  "note": "chesto = Kyushu battle cry, not the body part"
+ },
+ {
+  "id": 22,
+  "jp": "アマゾンキック",
+  "en": "Amazon Kick",
+  "verified": true
+ },
+ {
+  "id": 23,
+  "jp": "嵐旋風斬り",
+  "en": "Arashi Whirl Slash",
+  "verified": false,
+  "note": "wiki: Arashi Whirlwind Cut"
+ },
+ {
+  "id": 24,
+  "jp": "真向唐竹割",
+  "en": "Bamboo Split",
+  "verified": false
+ },
+ {
+  "id": 25,
+  "jp": "スカイキック",
+  "en": "Sky Kick",
+  "verified": true
+ },
+ {
+  "id": 26,
+  "jp": "破壊銃",
+  "en": "Destruction Gun",
+  "verified": false,
+  "note": "wiki: Robot Destruction Gun"
+ },
+ {
+  "id": 27,
+  "jp": "破壊銃",
+  "en": "Destruction Gun",
+  "verified": false
+ },
+ {
+  "id": 28,
+  "jp": "エレクトロファイヤー",
+  "en": "Electro Fire",
+  "verified": true
+ },
+ {
+  "id": 29,
+  "jp": "タックル電波投げ",
+  "en": "Shockwave Toss",
+  "verified": true
+ },
+ {
+  "id": 30,
+  "jp": "冷熱ハンド",
+  "en": "Thermal Hand",
+  "verified": true
+ },
+ {
+  "id": 31,
+  "jp": "ライダーパンチ",
+  "en": "Rider Punch",
+  "verified": true
+ },
+ {
+  "id": 32,
+  "jp": "ＲＸキック",
+  "en": "RX Kick",
+  "verified": true
+ },
+ {
+  "id": 33,
+  "jp": "バイオブレード",
+  "en": "Bio Blade",
+  "verified": false
+ },
+ {
+  "id": 34,
+  "jp": "ハードショット",
+  "en": "Hard Shot",
+  "verified": true
+ },
+ {
+  "id": 35,
+  "jp": "ロボ根性",
+  "en": "Robo Guts",
+  "verified": false
+ },
+ {
+  "id": 36,
+  "jp": "ワープスロットル",
+  "en": "Warp Throttle",
+  "verified": true
+ },
+ {
+  "id": 37,
+  "jp": "スティックムチ",
+  "en": "Stick Whip",
+  "verified": false
+ },
+ {
+  "id": 38,
+  "jp": "衝撃集中爆弾",
+  "en": "Focus Bomb",
+  "verified": true
+ },
+ {
+  "id": 39,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 40,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 41,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 42,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 43,
+  "jp": "テレポート",
+  "en": "Teleport",
+  "verified": false
+ },
+ {
+  "id": 44,
+  "jp": "砂もぐり",
+  "en": "Sand Burrow",
+  "verified": false
+ },
+ {
+  "id": 45,
+  "jp": "土もぐり",
+  "en": "Earth Burrow",
+  "verified": false
+ },
+ {
+  "id": 46,
+  "jp": "体あたり",
+  "en": "Body Slam",
+  "verified": false
+ },
+ {
+  "id": 47,
+  "jp": "マシンガン",
+  "en": "Machine Gun",
+  "verified": false
+ },
+ {
+  "id": 48,
+  "jp": "ファイヤーボム",
+  "en": "Fire Bomb",
+  "verified": false
+ },
+ {
+  "id": 49,
+  "jp": "ハカイダーショット",
+  "en": "Hakaider Shot",
+  "verified": true
+ },
+ {
+  "id": 50,
+  "jp": "電磁破壊砲",
+  "en": "EM Destroyer Cannon",
+  "verified": false,
+  "note": "EM = electromagnetic"
+ },
+ {
+  "id": 51,
+  "jp": "チェンジタンクーダ",
+  "en": "Change Tankuda",
+  "verified": false
+ },
+ {
+  "id": 52,
+  "jp": "ナイフキック",
+  "en": "Knife Kick",
+  "verified": false
+ },
+ {
+  "id": 53,
+  "jp": "シャドービーム",
+  "en": "Shadow Beam",
+  "verified": false
+ },
+ {
+  "id": 54,
+  "jp": "バズーカ砲",
+  "en": "Bazooka",
+  "verified": false
+ },
+ {
+  "id": 55,
+  "jp": "瞬間移動",
+  "en": "Instant Teleport",
+  "verified": false
+ },
+ {
+  "id": 56,
+  "jp": "ハカイダーショット",
+  "en": "Hakaider Shot",
+  "verified": true
+ },
+ {
+  "id": 57,
+  "jp": "アポロマグナム",
+  "en": "Apollo Magnum",
+  "verified": true
+ },
+ {
+  "id": 58,
+  "jp": "ビジンダーレザー",
+  "en": "Bijinder Laser",
+  "verified": false,
+  "note": "the Japanese reza is \"laser\""
+ },
+ {
+  "id": 59,
+  "jp": "仕込み銃",
+  "en": "Hidden Gun",
+  "verified": false
+ },
+ {
+  "id": 60,
+  "jp": "炎",
+  "en": "Flames",
+  "verified": false
+ },
+ {
+  "id": 61,
+  "jp": "大車輪突き",
+  "en": "Giant Wheel Thrust",
+  "verified": false
+ },
+ {
+  "id": 62,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 63,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 64,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 65,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 66,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 67,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 68,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 69,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 70,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 71,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 72,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 73,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 74,
+  "jp": "しっぽ打ち",
+  "en": "Tail Strike",
+  "verified": false
+ },
+ {
+  "id": 75,
+  "jp": "岩石頭落とし",
+  "en": "Boulder Head Drop",
+  "verified": false
+ },
+ {
+  "id": 76,
+  "jp": "火柱攻め",
+  "en": "Fire Pillar Attack",
+  "verified": false
+ },
+ {
+  "id": 77,
+  "jp": "右手フック連打",
+  "en": "Right Hook Barrage",
+  "verified": false
+ },
+ {
+  "id": 78,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 79,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 80,
+  "jp": "胸はさみ",
+  "en": "Chest Scissors",
+  "verified": false
+ },
+ {
+  "id": 81,
+  "jp": "物体凍結光線",
+  "en": "Object Freeze Ray",
+  "verified": false
+ },
+ {
+  "id": 82,
+  "jp": "電磁ムチ",
+  "en": "Electromagnetic Whip",
+  "verified": false
+ },
+ {
+  "id": 83,
+  "jp": "ミサイルボーガン",
+  "en": "Missile Bowgun",
+  "verified": true
+ },
+ {
+  "id": 84,
+  "jp": "シルバー大車輪キック",
+  "en": "Silver Swing Kick",
+  "verified": false
+ },
+ {
+  "id": 85,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 86,
+  "jp": "死神ミサイル",
+  "en": "Reaper Missile",
+  "verified": false
+ },
+ {
+  "id": 87,
+  "jp": "サイボーグノイズ",
+  "en": "Cyborg Noise",
+  "verified": false
+ },
+ {
+  "id": 88,
+  "jp": "斧投げ",
+  "en": "Axe Throw",
+  "verified": false
+ },
+ {
+  "id": 89,
+  "jp": "口機関銃",
+  "en": "Mouth Machine Gun",
+  "verified": false
+ },
+ {
+  "id": 90,
+  "jp": "キラーノコギリ攻め",
+  "en": "Killer Saw Attack",
+  "verified": false,
+  "note": "Devil Killer"
+ },
+ {
+  "id": 91,
+  "jp": "マッハチョップ",
+  "en": "Mach Chop",
+  "verified": false
+ },
+ {
+  "id": 92,
+  "jp": "歯車回転",
+  "en": "Gear Spin",
+  "verified": false
+ },
+ {
+  "id": 93,
+  "jp": "炎",
+  "en": "Flames",
+  "verified": false
+ },
+ {
+  "id": 94,
+  "jp": "大機雷",
+  "en": "Giant Mine",
+  "verified": false
+ },
+ {
+  "id": 95,
+  "jp": "大砲撃",
+  "en": "Heavy Bombardment",
+  "verified": false
+ },
+ {
+  "id": 96,
+  "jp": "隕石誘導装置",
+  "en": "Meteor Guidance",
+  "verified": false,
+  "note": "dialogue: Meteor Guidance Device"
+ },
+ {
+  "id": 97,
+  "jp": "毒針",
+  "en": "Poison Needle",
+  "verified": false
+ },
+ {
+  "id": 98,
+  "jp": "メキシコの花",
+  "en": "Mexican Flower",
+  "verified": false
+ },
+ {
+  "id": 99,
+  "jp": "冷気放射",
+  "en": "Cold Air Blast",
+  "verified": false
+ },
+ {
+  "id": 100,
+  "jp": "ダークストーム",
+  "en": "Dark Storm",
+  "verified": false
+ },
+ {
+  "id": 101,
+  "jp": "触覚ムチ",
+  "en": "Antenna Whip",
+  "verified": false
+ },
+ {
+  "id": 102,
+  "jp": "衝撃光波",
+  "en": "Shock Light Wave",
+  "verified": false
+ },
+ {
+  "id": 103,
+  "jp": "灼熱光球",
+  "en": "Scorching Orb",
+  "verified": false
+ },
+ {
+  "id": 104,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 105,
+  "jp": "怪光線",
+  "en": "Mystery Ray",
+  "verified": false
+ },
+ {
+  "id": 106,
+  "jp": "機能停止光線",
+  "en": "Shutdown Ray",
+  "verified": false
+ },
+ {
+  "id": 107,
+  "jp": "爪ブーメラン",
+  "en": "Claw Boomerang",
+  "verified": false
+ },
+ {
+  "id": 108,
+  "jp": "怪魔稲妻剣",
+  "en": "Kaima Lightning Sword",
+  "verified": false,
+  "note": "sibling renders kaima as Kaima; wiki: Demon Lightning Sword. 21 letters"
+ },
+ {
+  "id": 109,
+  "jp": "妖魔力",
+  "en": "Demonic Power",
+  "verified": false
+ },
+ {
+  "id": 110,
+  "jp": "レーザーガン",
+  "en": "Laser Gun",
+  "verified": false
+ },
+ {
+  "id": 111,
+  "jp": "溶解液",
+  "en": "Dissolving Fluid",
+  "verified": false
+ },
+ {
+  "id": 112,
+  "jp": "ジャガーバサミ",
+  "en": "Jaguar Scissors",
+  "verified": false
+ },
+ {
+  "id": 113,
+  "jp": "地震",
+  "en": "Earthquake",
+  "verified": false
+ },
+ {
+  "id": 114,
+  "jp": "ヒマラヤの悪魔",
+  "en": "Himalayan Devil",
+  "verified": false,
+  "note": "virus carried by Corpse Bat; dialogue: Devil of the Himalayas"
+ },
+ {
+  "id": 115,
+  "jp": "アポロショット",
+  "en": "Apollo Shot",
+  "verified": true
+ },
+ {
+  "id": 116,
+  "jp": "ギロチンハット",
+  "en": "Guillotine Hat",
+  "verified": false
+ },
+ {
+  "id": 117,
+  "jp": "エネルギー吸収糸",
+  "en": "Energy Drain Thread",
+  "verified": false
+ },
+ {
+  "id": 118,
+  "jp": "斧投げ",
+  "en": "Axe Throw",
+  "verified": false
+ },
+ {
+  "id": 119,
+  "jp": "溶解液",
+  "en": "Dissolving Fluid",
+  "verified": false
+ },
+ {
+  "id": 120,
+  "jp": "クモの糸",
+  "en": "Spider Thread",
+  "verified": false
+ },
+ {
+  "id": 121,
+  "jp": "大火炎放射",
+  "en": "Great Flamethrower",
+  "verified": false
+ },
+ {
+  "id": 122,
+  "jp": "電撃槍",
+  "en": "Shock Spear",
+  "verified": false
+ },
+ {
+  "id": 123,
+  "jp": "バズーカ砲",
+  "en": "Bazooka",
+  "verified": false
+ },
+ {
+  "id": 124,
+  "jp": "くちばしニードル",
+  "en": "Beak Needle",
+  "verified": false
+ },
+ {
+  "id": 125,
+  "jp": "黄金病",
+  "en": "Golden Plague",
+  "verified": false
+ },
+ {
+  "id": 126,
+  "jp": "火炎",
+  "en": "Blaze",
+  "verified": false
+ },
+ {
+  "id": 127,
+  "jp": "蝶変化",
+  "en": "Butterfly Change",
+  "verified": false
+ },
+ {
+  "id": 128,
+  "jp": "デッドハンド",
+  "en": "Dead Hand",
+  "verified": false
+ },
+ {
+  "id": 129,
+  "jp": "ケイトガス",
+  "en": "Kate Gas",
+  "verified": false
+ },
+ {
+  "id": 130,
+  "jp": "スティール",
+  "en": "Steel",
+  "verified": false,
+  "note": "could also be read \"Steal\"; not settled"
+ },
+ {
+  "id": 131,
+  "jp": "スカイキック",
+  "en": "Sky Kick",
+  "verified": true
+ },
+ {
+  "id": 132,
+  "jp": "ヤモリ爆弾",
+  "en": "Gecko Bomb",
+  "verified": false
+ },
+ {
+  "id": 133,
+  "jp": "黒ダマ地雷",
+  "en": "Black Ball Mine",
+  "verified": false
+ },
+ {
+  "id": 134,
+  "jp": "カイメン玉ころがし",
+  "en": "Kaimen Ball Roll",
+  "verified": false
+ },
+ {
+  "id": 135,
+  "jp": "ドリルツノ",
+  "en": "Drill Horn",
+  "verified": false
+ },
+ {
+  "id": 136,
+  "jp": "アバラ火の玉",
+  "en": "Rib Fireball",
+  "verified": false
+ },
+ {
+  "id": 137,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 138,
+  "jp": "ＳＬヘディング",
+  "en": "Locomotive Header",
+  "verified": false
+ },
+ {
+  "id": 139,
+  "jp": "爪棒マシンガン",
+  "en": "Claw Rod Machine Gun",
+  "verified": false
+ },
+ {
+  "id": 140,
+  "jp": "槍ミサイル",
+  "en": "Spear Missile",
+  "verified": false
+ },
+ {
+  "id": 141,
+  "jp": "日輪ファイヤー",
+  "en": "Sun Halo Fire",
+  "verified": false
+ },
+ {
+  "id": 142,
+  "jp": "大噴火",
+  "en": "Great Eruption",
+  "verified": false
+ },
+ {
+  "id": 143,
+  "jp": "大ジャンプ",
+  "en": "Great Jump",
+  "verified": false
+ },
+ {
+  "id": 144,
+  "jp": "吸血",
+  "en": "Blood Drain",
+  "verified": false
+ },
+ {
+  "id": 145,
+  "jp": "猛毒ガス",
+  "en": "Deadly Poison Gas",
+  "verified": false
+ },
+ {
+  "id": 146,
+  "jp": "サーベル",
+  "en": "Saber",
+  "verified": false
+ },
+ {
+  "id": 147,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 148,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 149,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 150,
+  "jp": "破壊光線",
+  "en": "Destruction Ray",
+  "verified": false
+ },
+ {
+  "id": 151,
+  "jp": "テレポート",
+  "en": "Teleport",
+  "verified": false
+ },
+ {
+  "id": 152,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 153,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 154,
+  "jp": "テレポート",
+  "en": "Teleport",
+  "verified": false
+ },
+ {
+  "id": 155,
+  "jp": "光熱線",
+  "en": "Heat Ray",
+  "verified": false
+ },
+ {
+  "id": 156,
+  "jp": "炎",
+  "en": "Flames",
+  "verified": false
+ },
+ {
+  "id": 157,
+  "jp": "テレポート",
+  "en": "Teleport",
+  "verified": false
+ },
+ {
+  "id": 158,
+  "jp": "スネークビーム",
+  "en": "Snake Beam",
+  "verified": false
+ },
+ {
+  "id": 159,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 160,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 161,
+  "jp": "回復",
+  "en": "Recover",
+  "verified": false
+ },
+ {
+  "id": 162,
+  "jp": "いかづち",
+  "en": "Thunderbolt",
+  "verified": false
+ },
+ {
+  "id": 163,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 164,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 165,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 166,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 167,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 168,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 169,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 170,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 171,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 172,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 173,
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": 174,
+  "jp": "オープニング",
+  "en": "Opening",
+  "verified": false
+ },
+ {
+  "id": 175,
+  "jp": "ライダーキック",
+  "en": "Rider Kick",
+  "verified": true
+ },
+ {
+  "id": 176,
+  "jp": "ライダーダブルキック",
+  "en": "Rider Double Kick",
+  "verified": true
+ },
+ {
+  "id": 177,
+  "jp": "ライダーキック",
+  "en": "Rider Kick",
+  "verified": true
+ },
+ {
+  "id": 178,
+  "jp": "デンジエンド",
+  "en": "Electromagnetic End",
+  "verified": true,
+  "note": "sibling glossary; wiki: Denji End"
+ },
+ {
+  "id": 179,
+  "jp": "ダブルキカイダーアタック",
+  "en": "Dbl. Kikaider Attack",
+  "verified": false,
+  "note": "dialogue: Double Kikaider Attack"
+ },
+ {
+  "id": 180,
+  "jp": "ゴレンジャーストーム",
+  "en": "Gorenger Storm",
+  "verified": true
+ },
+ {
+  "id": 181,
+  "jp": "トリプルＺ",
+  "en": "Triple Z",
+  "verified": false,
+  "note": "three-android team attack"
+ },
+ {
+  "id": 182,
+  "jp": "Ｖ３ホッパー",
+  "en": "V3 Hopper",
+  "verified": true
+ },
+ {
+  "id": 183,
+  "jp": "ブラストレーザー",
+  "en": "Blast Laser",
+  "verified": true
+ },
+ {
+  "id": 184,
+  "jp": "ジャッカーコバック",
+  "en": "JAKQ Covack",
+  "verified": true
+ },
+ {
+  "id": 185,
+  "jp": "ビッグボンバー",
+  "en": "Big Bomber",
+  "verified": true
+ },
+ {
+  "id": 186,
+  "jp": "Ｘ二段キック",
+  "en": "X Two-Step Kick",
+  "verified": true
+ },
+ {
+  "id": 187,
+  "jp": "スカイジェット変形",
+  "en": "Skyjet Transform",
+  "verified": false
+ },
+ {
+  "id": 188,
+  "jp": "レーダー",
+  "en": "Radar",
+  "verified": false
+ },
+ {
+  "id": 189,
+  "jp": "グランカー変形",
+  "en": "Grancar Transform",
+  "verified": false
+ },
+ {
+  "id": 190,
+  "jp": "超力招来",
+  "en": "Choriki Shorai",
+  "verified": true
+ },
+ {
+  "id": 191,
+  "jp": "ゼーバーイナズマンＦ",
+  "en": "Zeber Inazuman Flash",
+  "verified": true,
+  "note": "sibling glossary"
+ },
+ {
+  "id": 192,
+  "jp": "大切断",
+  "en": "Wild Slash",
+  "verified": true
+ },
+ {
+  "id": 193,
+  "jp": "秘剣影写し",
+  "en": "Secret: Shadow Copy",
+  "verified": false,
+  "note": "wiki: Secret Sword Shadow Copy"
+ },
+ {
+  "id": 194,
+  "jp": "嵐兄弟合体技",
+  "en": "Arashi Bros. Combo",
+  "verified": false
+ },
+ {
+  "id": 195,
+  "jp": "大回転スカイキック",
+  "en": "Revolving Sky Kick",
+  "verified": false,
+  "note": "wiki: Big Revolving Sky Kick"
+ },
+ {
+  "id": 196,
+  "jp": "頭部破壊砲",
+  "en": "Head Cannon",
+  "verified": false,
+  "note": "literal: head-mounted destruction cannon"
+ },
+ {
+  "id": 197,
+  "jp": "ストロンガー電キック",
+  "en": "Stronger Electro Kick",
+  "verified": true,
+  "note": "21 letters; full wiki name"
+ },
+ {
+  "id": 198,
+  "jp": "ウルトラサイクロン",
+  "en": "Ultra Cyclone",
+  "verified": true
+ },
+ {
+  "id": 199,
+  "jp": "エレキハンド",
+  "en": "Elec Hand",
+  "verified": true
+ },
+ {
+  "id": 200,
+  "jp": "レーダーハンド",
+  "en": "Radar Hand",
+  "verified": true
+ },
+ {
+  "id": 201,
+  "jp": "ライダーキック",
+  "en": "Rider Kick",
+  "verified": true
+ },
+ {
+  "id": 202,
+  "jp": "ロボ変身",
+  "en": "Robo Henshin",
+  "verified": false
+ },
+ {
+  "id": 203,
+  "jp": "バイオ変身",
+  "en": "Bio Henshin",
+  "verified": false
+ },
+ {
+  "id": 204,
+  "jp": "リボルクラッシュ",
+  "en": "Revol Crash",
+  "verified": true
+ },
+ {
+  "id": 205,
+  "jp": "スパークカッター",
+  "en": "Spark Cutter",
+  "verified": true
+ },
+ {
+  "id": 206,
+  "jp": "ゲル状化",
+  "en": "Gel Form",
+  "verified": false
+ },
+ {
+  "id": 207,
+  "jp": "ロボコンカー",
+  "en": "Robocon Car",
+  "verified": false
+ },
+ {
+  "id": 208,
+  "jp": "マシンサンダー",
+  "en": "Machine Thunder",
+  "verified": true
+ },
+ {
+  "id": 209,
+  "jp": "ポワトリンフラッシュ",
+  "en": "Poitrine Flash",
+  "verified": false
+ },
+ {
+  "id": 210,
+  "jp": "ＺＸキック",
+  "en": "ZX Kick",
+  "verified": false
+ },
+ {
+  "id": 211,
+  "jp": "三門砲",
+  "en": "Triple Cannon",
+  "verified": false
+ },
+ {
+  "id": 212,
+  "jp": "ライダーキック",
+  "en": "Rider Kick",
+  "verified": true
+ },
+ {
+  "id": 213,
+  "jp": "シャドーセイバー",
+  "en": "Shadow Saber",
+  "verified": true
+ },
+ {
+  "id": 214,
+  "jp": "トランプショット",
+  "en": "Trump Shot",
+  "verified": false
+ },
+ {
+  "id": 215,
+  "jp": "クロスハリケーン",
+  "en": "Cross Hurricane",
+  "verified": false
+ },
+ {
+  "id": 216,
+  "jp": "念動力",
+  "en": "Telekinesis",
+  "verified": false
+ },
+ {
+  "id": 217,
+  "jp": "強風",
+  "en": "Gale",
+  "verified": false
+ },
+ {
+  "id": 218,
+  "jp": "レーザー光線",
+  "en": "Laser Beam",
+  "verified": false
+ },
+ {
+  "id": 219,
+  "jp": "甲羅くずし",
+  "en": "Shell Breaker",
+  "verified": true
+ },
+ {
+  "id": 220,
+  "jp": "毒液",
+  "en": "Venom",
+  "verified": false
+ },
+ {
+  "id": 221,
+  "jp": "超念力",
+  "en": "Super Psychokinesis",
+  "verified": false
+ },
+ {
+  "id": 222,
+  "jp": "大火炎放射",
+  "en": "Great Flamethrower",
+  "verified": false
+ },
+ {
+  "id": 223,
+  "jp": "悪魔笛",
+  "en": "Devil's Flute",
+  "verified": false
+ },
+ {
+  "id": 224,
+  "jp": "黒十字スパーク",
+  "en": "Black Cross Spark",
+  "verified": false
+ },
+ {
+  "id": 225,
+  "jp": "エンディング",
+  "en": "Ending",
+  "verified": false
+ },
+ {
+  "id": 226,
+  "jp": "スタッフロール",
+  "en": "Staff Roll",
+  "verified": false
+ },
+ {
+  "id": 227,
+  "jp": "カミングスーン",
+  "en": "Coming Soon",
+  "verified": false
+ },
+ {
+  "id": 228,
+  "jp": "岩石落し",
+  "en": "Rock Drop",
+  "verified": true
+ }
+]

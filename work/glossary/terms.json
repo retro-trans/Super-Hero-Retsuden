@@ -1,0 +1,2401 @@
+[
+ {
+  "jp": "剛力招来",
+  "en": "Goriki Shorai!",
+  "kind": "call and catchphrase",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "超力招来",
+  "en": "Choriki Shorai!",
+  "kind": "call and catchphrase",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "キョーダインパワー",
+  "en": "Kyodain Power!",
+  "kind": "call and catchphrase",
+  "note": "",
+  "verified": false,
+  "count": 6,
+  "files": 2
+ },
+ {
+  "jp": "チェスト",
+  "en": "Chesto!",
+  "kind": "call and catchphrase",
+  "note": "Inazuman's battle cry",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "ロボ根性",
+  "en": "Robo Guts!",
+  "kind": "call and catchphrase",
+  "note": "",
+  "verified": false,
+  "count": 5,
+  "files": 3
+ },
+ {
+  "jp": "天が呼ぶ",
+  "en": "The heavens call, the earth calls, the people call",
+  "kind": "call and catchphrase",
+  "note": "opening of Stronger's speech",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "真っ赤に燃える",
+  "en": "My blood of justice burns bright red! Tear through evil, Atom Shot!",
+  "kind": "call and catchphrase",
+  "note": "Spade Ace; the quiz blanks \"Atom\"",
+  "verified": false,
+  "count": 3,
+  "files": 3
+ },
+ {
+  "jp": "怒りのエレキ",
+  "en": "With a clang of my sword and furious electricity, I'll protect this blue Earth!",
+  "kind": "call and catchphrase",
+  "note": "Dia Jack; the quiz blanks つばなり = \"clang\"",
+  "verified": false,
+  "count": 3,
+  "files": 3
+ },
+ {
+  "jp": "娘十八",
+  "en": "A girl of eighteen casts tears aside, a peach blossom blooming on the battlefield!",
+  "kind": "call and catchphrase",
+  "note": "Heart Queen; the quiz blanks \"tears\"",
+  "verified": false,
+  "count": 3,
+  "files": 3
+ },
+ {
+  "jp": "重いパンチ",
+  "en": "When my heavy punch roars, a green wind whirls!",
+  "kind": "call and catchphrase",
+  "note": "Clover King; the quiz blanks \"green wind\"",
+  "verified": false,
+  "count": 3,
+  "files": 3
+ },
+ {
+  "jp": "南無三討宿敵",
+  "en": "Namusan! Slay the sworn foe! Mighty life, revive!",
+  "kind": "call and catchphrase",
+  "note": "Iron Claw's chant",
+  "verified": false,
+  "count": 8,
+  "files": 2
+ },
+ {
+  "jp": "イィー",
+  "en": "Eee!",
+  "kind": "combatant cry",
+  "note": "Shocker, Destron; also イー",
+  "verified": false,
+  "count": 5,
+  "files": 3
+ },
+ {
+  "jp": "ディー",
+  "en": "Dee!",
+  "kind": "combatant cry",
+  "note": "Desper Soldier",
+  "verified": false,
+  "count": 8,
+  "files": 5
+ },
+ {
+  "jp": "ウィー",
+  "en": "Wee!",
+  "kind": "combatant cry",
+  "note": "Crimer",
+  "verified": false,
+  "count": 4,
+  "files": 4
+ },
+ {
+  "jp": "ホイッ",
+  "en": "Hoi!",
+  "kind": "combatant cry",
+  "note": "Zolder",
+  "verified": false,
+  "count": 8,
+  "files": 7
+ },
+ {
+  "jp": "ダイン！",
+  "en": "Dyne!",
+  "kind": "combatant cry",
+  "note": "Robot Soldier",
+  "verified": false,
+  "count": 10,
+  "files": 4
+ },
+ {
+  "jp": "ハイル",
+  "en": "Heil!",
+  "kind": "combatant cry",
+  "note": "Androbot",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "キョー！",
+  "en": "Kyo!",
+  "kind": "combatant cry",
+  "note": "Kyodain",
+  "verified": false,
+  "count": 11,
+  "files": 6
+ },
+ {
+  "jp": "キキキ",
+  "en": "Ki ki ki!",
+  "kind": "combatant cry",
+  "note": "Amazon; White Bone Musasabi too",
+  "verified": false,
+  "count": 55,
+  "files": 8
+ },
+ {
+  "jp": "おやっさん",
+  "en": "Pops",
+  "kind": "form of address",
+  "note": "here: the Dogma Fighter old-timer",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 15,
+  "files": 1
+ },
+ {
+  "jp": "先輩",
+  "en": "sir / senior",
+  "kind": "form of address",
+  "note": "Skyrider to older Riders: \"my seniors\"; numbered 〜号先輩: \"No. 278, sir\"",
+  "verified": false,
+  "count": 27,
+  "files": 3
+ },
+ {
+  "jp": "兄さん",
+  "en": "Brother",
+  "kind": "form of address",
+  "note": "Kikaider to 01; Grounzel to Skyzel: \"Bro\"",
+  "verified": false,
+  "count": 28,
+  "files": 6
+ },
+ {
+  "jp": "弟よ",
+  "en": "little brother",
+  "kind": "form of address",
+  "note": "01 to Kikaider",
+  "verified": false,
+  "count": 6,
+  "files": 3
+ },
+ {
+  "jp": "兄者",
+  "en": "Brother",
+  "kind": "form of address",
+  "note": "Arashi to Tsukinowa",
+  "verified": false,
+  "count": 4,
+  "files": 2
+ },
+ {
+  "jp": "大ちゃん",
+  "en": "Dai",
+  "kind": "form of address",
+  "note": "Aorenger to Kirenger",
+  "verified": false,
+  "count": 3,
+  "files": 1
+ },
+ {
+  "jp": "お嬢ちゃん",
+  "en": "little miss",
+  "kind": "form of address",
+  "note": "",
+  "verified": false,
+  "count": 46,
+  "files": 1
+ },
+ {
+  "jp": "オジちゃん",
+  "en": "mister",
+  "kind": "form of address",
+  "note": "Mika to No. 326",
+  "verified": false,
+  "count": 12,
+  "files": 1
+ },
+ {
+  "jp": "陛下",
+  "en": "Your Majesty",
+  "kind": "form of address",
+  "note": "Crisis Emperor",
+  "verified": false,
+  "count": 5,
+  "files": 3
+ },
+ {
+  "jp": "教官",
+  "en": "Instructor",
+  "kind": "form of address",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 1
+ },
+ {
+  "jp": "貴様",
+  "en": "you",
+  "kind": "form of address",
+  "note": "hostile: carry the insult in tone",
+  "verified": false,
+  "count": 239,
+  "files": 83
+ },
+ {
+  "jp": "変身",
+  "en": "Henshin",
+  "kind": "general term",
+  "note": "the call and named form; narration \"transform\"",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 102,
+  "files": 10
+ },
+ {
+  "jp": "変身忍者",
+  "en": "Henshin Ninja",
+  "kind": "general term",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 71,
+  "files": 5
+ },
+ {
+  "jp": "化身忍者",
+  "en": "Incarnation Ninja",
+  "kind": "general term",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 11,
+  "files": 4
+ },
+ {
+  "jp": "西洋怪人",
+  "en": "Western Monster",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 3
+ },
+ {
+  "jp": "怪人",
+  "en": "monster",
+  "kind": "general term",
+  "note": "never \"kaijin\"",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 425,
+  "files": 38
+ },
+ {
+  "jp": "大怪人",
+  "en": "Grand Mutant",
+  "kind": "general term",
+  "note": "Gorgom's three",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 113,
+  "files": 6
+ },
+ {
+  "jp": "悪人怪人",
+  "en": "Villain Monster",
+  "kind": "general term",
+  "note": "GOD's Lupin, Napoleon, Geronimo",
+  "verified": false,
+  "count": 4,
+  "files": 2
+ },
+ {
+  "jp": "超Ａ級怪人",
+  "en": "Super A-Class Monster",
+  "kind": "general term",
+  "note": "Jin Dogma",
+  "verified": false,
+  "count": 7,
+  "files": 3
+ },
+ {
+  "jp": "獣人",
+  "en": "Beastman",
+  "kind": "general term",
+  "note": "plural Beastmen",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 94,
+  "files": 4
+ },
+ {
+  "jp": "改造人間",
+  "en": "cyborg",
+  "kind": "general term",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 11,
+  "files": 2
+ },
+ {
+  "jp": "改造手術",
+  "en": "cyborg surgery",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 4,
+  "files": 3
+ },
+ {
+  "jp": "人造人間",
+  "en": "android",
+  "kind": "general term",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 15,
+  "files": 4
+ },
+ {
+  "jp": "アンドロイド",
+  "en": "android",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 31,
+  "files": 11
+ },
+ {
+  "jp": "電波人間",
+  "en": "Electro-Wave Human",
+  "kind": "general term",
+  "note": "Tackle",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "サイバロイド",
+  "en": "Cyberoid",
+  "kind": "general term",
+  "note": "the Kyodain",
+  "verified": false,
+  "count": 3,
+  "files": 2
+ },
+ {
+  "jp": "ダダロイド",
+  "en": "Dadaroid",
+  "kind": "general term",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 49,
+  "files": 6
+ },
+ {
+  "jp": "怪魔ロボット",
+  "en": "Kaima Robot",
+  "kind": "general term",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 4,
+  "files": 2
+ },
+ {
+  "jp": "ミュータンロボット",
+  "en": "Mutant Robot",
+  "kind": "general term",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "戦闘員",
+  "en": "combatant",
+  "kind": "general term",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 346,
+  "files": 38
+ },
+ {
+  "jp": "大幹部",
+  "en": "top executive",
+  "kind": "general term",
+  "note": "幹部 = executive",
+  "verified": false,
+  "count": 48,
+  "files": 12
+ },
+ {
+  "jp": "首領",
+  "en": "Leader",
+  "kind": "general term",
+  "note": "named: X's Great Leader",
+  "verified": false,
+  "count": 558,
+  "files": 38
+ },
+ {
+  "jp": "大首領",
+  "en": "Great Leader",
+  "kind": "general term",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 230,
+  "files": 14
+ },
+ {
+  "jp": "総統",
+  "en": "Fuhrer",
+  "kind": "general term",
+  "note": "総統閣下 = Your Excellency / His Excellency",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 209,
+  "files": 18
+ },
+ {
+  "jp": "世紀王",
+  "en": "Century King",
+  "kind": "general term",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 5,
+  "files": 3
+ },
+ {
+  "jp": "創世王",
+  "en": "Creation King",
+  "kind": "general term",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 92,
+  "files": 8
+ },
+ {
+  "jp": "超能力",
+  "en": "psychic powers",
+  "kind": "general term",
+  "note": "超能力者 = psychic",
+  "verified": false,
+  "count": 14,
+  "files": 3
+ },
+ {
+  "jp": "必殺技",
+  "en": "finishing move",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 39,
+  "files": 9
+ },
+ {
+  "jp": "ヒーロー",
+  "en": "hero",
+  "kind": "general term",
+  "note": "ヒーローども = you heroes / those heroes",
+  "verified": false,
+  "count": 531,
+  "files": 107
+ },
+ {
+  "jp": "悪の組織",
+  "en": "evil organization",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 239,
+  "files": 52
+ },
+ {
+  "jp": "正義の味方",
+  "en": "champion of justice",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 56,
+  "files": 16
+ },
+ {
+  "jp": "Ａ級ロボット",
+  "en": "A-Class Robot",
+  "kind": "general term",
+  "note": "Robocon's goal",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "ハートマーク",
+  "en": "Heart Mark",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "ロボット学校",
+  "en": "Robot School",
+  "kind": "general term",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "キングストーン",
+  "en": "King Stone",
+  "kind": "item and device",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 28,
+  "files": 8
+ },
+ {
+  "jp": "太陽の石",
+  "en": "Sun Stone",
+  "kind": "item and device",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "月の石",
+  "en": "Moon Stone",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "サタンサーベル",
+  "en": "Satansaber",
+  "kind": "item and device",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 12,
+  "files": 3
+ },
+ {
+  "jp": "リボルケイン",
+  "en": "Revolcane",
+  "kind": "item and device",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "ギギの腕輪",
+  "en": "GiGi Armlet",
+  "kind": "item and device",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 52,
+  "files": 6
+ },
+ {
+  "jp": "ガガの腕輪",
+  "en": "GaGa Armlet",
+  "kind": "item and device",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 27,
+  "files": 2
+ },
+ {
+  "jp": "良心回路",
+  "en": "Conscience Circuit",
+  "kind": "item and device",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 24,
+  "files": 7
+ },
+ {
+  "jp": "服従回路",
+  "en": "Obedience Circuit",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "復活回路",
+  "en": "Revival Circuit",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "言語回路",
+  "en": "Language Circuit",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "戦闘回路",
+  "en": "Battle Circuit",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 4,
+  "files": 1
+ },
+ {
+  "jp": "闘争回路",
+  "en": "Combat Circuit",
+  "kind": "item and device",
+  "note": "Waruder's",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "ＲＳ装置",
+  "en": "RS Device",
+  "kind": "item and device",
+  "note": "コア = core",
+  "verified": false,
+  "count": 91,
+  "files": 4
+ },
+ {
+  "jp": "時空断裂システム",
+  "en": "Space-Time Rift System",
+  "kind": "item and device",
+  "note": "時空断裂メカ = Space-Time Rift Mech",
+  "verified": false,
+  "count": 17,
+  "files": 2
+ },
+ {
+  "jp": "バダンニウム",
+  "en": "Badanium",
+  "kind": "item and device",
+  "note": "バダンニウム６４ = Badanium 64",
+  "verified": false,
+  "count": 30,
+  "files": 1
+ },
+ {
+  "jp": "原子力限定機",
+  "en": "Nuclear Limiter",
+  "kind": "item and device",
+  "note": "stolen by BAD to build a bomb",
+  "verified": false,
+  "count": 30,
+  "files": 2
+ },
+ {
+  "jp": "酸素破壊装置",
+  "en": "Oxygen Destroyer",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 25,
+  "files": 1
+ },
+ {
+  "jp": "地殻変動装置",
+  "en": "Tectonic Device",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 10,
+  "files": 1
+ },
+ {
+  "jp": "転送装置",
+  "en": "Teleporter",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 15,
+  "files": 1
+ },
+ {
+  "jp": "音波受信装置",
+  "en": "Sound Wave Receiver",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 3
+ },
+ {
+  "jp": "いん石誘導装置",
+  "en": "Meteor Guidance Device",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 41,
+  "files": 2
+ },
+ {
+  "jp": "コントロール装置",
+  "en": "Control Device",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 35,
+  "files": 5
+ },
+ {
+  "jp": "サポート装置",
+  "en": "Support Device",
+  "kind": "item and device",
+  "note": "第３サポート装置 = Support Device No. 3",
+  "verified": false,
+  "count": 16,
+  "files": 1
+ },
+ {
+  "jp": "爆破装置",
+  "en": "Detonator",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 15,
+  "files": 2
+ },
+ {
+  "jp": "自爆装置",
+  "en": "Self-Destruct Device",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 3
+ },
+ {
+  "jp": "エネルギーキューブ",
+  "en": "Energy Cube",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 14,
+  "files": 1
+ },
+ {
+  "jp": "時限爆弾",
+  "en": "Time Bomb",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 59,
+  "files": 8
+ },
+ {
+  "jp": "サタン爆弾",
+  "en": "Satan Bomb",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 14,
+  "files": 1
+ },
+ {
+  "jp": "中性子爆弾",
+  "en": "Neutron Bomb",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 16,
+  "files": 1
+ },
+ {
+  "jp": "マグマン移動爆弾",
+  "en": "Magman Mobile Bomb",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "新型爆弾",
+  "en": "New-Type Bomb",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 4
+ },
+ {
+  "jp": "プロトンロケット",
+  "en": "Proton Rocket",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 44,
+  "files": 1
+ },
+ {
+  "jp": "ジュピタースーパー１",
+  "en": "Jupiter Super 1",
+  "kind": "item and device",
+  "note": "spaceship; drop 号",
+  "verified": false,
+  "count": 47,
+  "files": 3
+ },
+ {
+  "jp": "人工太陽",
+  "en": "Artificial Sun",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 17,
+  "files": 3
+ },
+ {
+  "jp": "ゼーバー",
+  "en": "Zeber",
+  "kind": "item and device",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 4,
+  "files": 3
+ },
+ {
+  "jp": "ファイブハンド",
+  "en": "Five Hands",
+  "kind": "item and device",
+  "note": "チェーンジ、Xハンド！ = Change! X Hand!",
+  "verified": false,
+  "count": 11,
+  "files": 3
+ },
+ {
+  "jp": "レッドビュート",
+  "en": "Red Bute",
+  "kind": "item and device",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "ライドル",
+  "en": "Ridol",
+  "kind": "item and device",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "秘宝王冠",
+  "en": "Treasure Crown",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 6,
+  "files": 1
+ },
+ {
+  "jp": "高周波",
+  "en": "high frequency",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 8,
+  "files": 1
+ },
+ {
+  "jp": "動力炉",
+  "en": "Power Reactor",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 57,
+  "files": 3
+ },
+ {
+  "jp": "カードキー",
+  "en": "Keycard",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 11,
+  "files": 1
+ },
+ {
+  "jp": "黄金病",
+  "en": "Golden Plague",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 22,
+  "files": 3
+ },
+ {
+  "jp": "カタルシスウェーブ",
+  "en": "Catharsis Wave",
+  "kind": "item and device",
+  "note": "Machineman's reforming beam",
+  "verified": false,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "念力波",
+  "en": "Psychic Waves",
+  "kind": "item and device",
+  "note": "Iron Claw's",
+  "verified": false,
+  "count": 8,
+  "files": 4
+ },
+ {
+  "jp": "メモリアルアイテム",
+  "en": "Memorial Item",
+  "kind": "item and device",
+  "note": "",
+  "verified": false,
+  "count": 3,
+  "files": 1
+ },
+ {
+  "jp": "メキシコの花作戦",
+  "en": "Operation Mexican Flower",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "流れ星作戦",
+  "en": "Operation Shooting Star",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "毒水道作戦",
+  "en": "Operation Poison Water",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 19,
+  "files": 1
+ },
+ {
+  "jp": "Ｚ作戦",
+  "en": "Operation Z",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "Ｄ作戦",
+  "en": "Operation D",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 14,
+  "files": 2
+ },
+ {
+  "jp": "Ｄ計画",
+  "en": "Project D",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 16,
+  "files": 1
+ },
+ {
+  "jp": "サタン爆弾作戦",
+  "en": "Operation Satan Bomb",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 1
+ },
+ {
+  "jp": "富士山大噴火計画",
+  "en": "Mt. Fuji Eruption Plan",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 14,
+  "files": 1
+ },
+ {
+  "jp": "東京壊滅計画",
+  "en": "Tokyo Annihilation Plan",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 4,
+  "files": 2
+ },
+ {
+  "jp": "陽動作戦",
+  "en": "diversion",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 2
+ },
+ {
+  "jp": "最終作戦",
+  "en": "Final Operation",
+  "kind": "operation",
+  "note": "",
+  "verified": false,
+  "count": 10,
+  "files": 3
+ },
+ {
+  "jp": "ショッカー",
+  "en": "Shocker",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 354,
+  "files": 19
+ },
+ {
+  "jp": "ゲルショッカー",
+  "en": "Gel-Shocker",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 61,
+  "files": 4
+ },
+ {
+  "jp": "デストロン",
+  "en": "Destron",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 290,
+  "files": 11
+ },
+ {
+  "jp": "ＧＯＤ",
+  "en": "GOD",
+  "kind": "organization",
+  "note": "caps, never \"God\"",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 112,
+  "files": 6
+ },
+ {
+  "jp": "ＧＯＤ秘密警察",
+  "en": "GOD Secret Police",
+  "kind": "organization",
+  "note": "",
+  "verified": false,
+  "count": 15,
+  "files": 4
+ },
+ {
+  "jp": "ＧＯＤ秘密機関",
+  "en": "GOD Secret Organization",
+  "kind": "organization",
+  "note": "",
+  "verified": false,
+  "count": 8,
+  "files": 1
+ },
+ {
+  "jp": "ゲドン",
+  "en": "Gedon",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 92,
+  "files": 6
+ },
+ {
+  "jp": "ガランダー帝国",
+  "en": "Garander Empire",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 45,
+  "files": 7
+ },
+ {
+  "jp": "ブラックサタン",
+  "en": "Black Satan",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 75,
+  "files": 11
+ },
+ {
+  "jp": "デルザー軍団",
+  "en": "Delzer Army",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 6,
+  "files": 1
+ },
+ {
+  "jp": "ネオショッカー",
+  "en": "Neo-Shocker",
+  "kind": "organization",
+  "note": "hyphen as in Gel-Shocker",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 113,
+  "files": 9
+ },
+ {
+  "jp": "ドグマ",
+  "en": "Dogma",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 745,
+  "files": 10
+ },
+ {
+  "jp": "ドグマ王国",
+  "en": "Dogma Kingdom",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 4,
+  "files": 1
+ },
+ {
+  "jp": "ジンドグマ",
+  "en": "Jin Dogma",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 113,
+  "files": 9
+ },
+ {
+  "jp": "バダン",
+  "en": "Badan",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 130,
+  "files": 2
+ },
+ {
+  "jp": "ゴルゴム",
+  "en": "Gorgom",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 58,
+  "files": 7
+ },
+ {
+  "jp": "クライシス帝国",
+  "en": "Crisis Empire",
+  "kind": "organization",
+  "note": "クライシス alone = Crisis",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 53,
+  "files": 6
+ },
+ {
+  "jp": "黒十字軍",
+  "en": "Black Cross Army",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 83,
+  "files": 10
+ },
+ {
+  "jp": "ネオ十字軍",
+  "en": "Neo-Cross Army",
+  "kind": "organization",
+  "note": "the rebuilt Black Cross Army",
+  "verified": false,
+  "count": 41,
+  "files": 5
+ },
+ {
+  "jp": "クライム",
+  "en": "CRIME",
+  "kind": "organization",
+  "note": "caps; 犯罪組織クライム = the crime syndicate CRIME",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 80,
+  "files": 6
+ },
+ {
+  "jp": "ダーク",
+  "en": "DARK",
+  "kind": "organization",
+  "note": "caps",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 289,
+  "files": 15
+ },
+ {
+  "jp": "ダーク破壊部隊",
+  "en": "DARK Destruction Squad",
+  "kind": "organization",
+  "note": "",
+  "verified": false,
+  "count": 19,
+  "files": 2
+ },
+ {
+  "jp": "シャドウ",
+  "en": "SHADOW",
+  "kind": "organization",
+  "note": "caps for the organization; \"Shadow\" inside names",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 305,
+  "files": 10
+ },
+ {
+  "jp": "ハカイダー部隊",
+  "en": "Hakaider Squad",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 20,
+  "files": 3
+ },
+ {
+  "jp": "ハカイダー四人衆",
+  "en": "Hakaider Four",
+  "kind": "organization",
+  "note": "Gill, Blue, Red, Silver",
+  "verified": false,
+  "count": 10,
+  "files": 3
+ },
+ {
+  "jp": "新人類帝国",
+  "en": "Neo-Human Empire",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 61,
+  "files": 6
+ },
+ {
+  "jp": "ファントム軍団",
+  "en": "Phantom Army",
+  "kind": "organization",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "デスパー軍団",
+  "en": "Desper Army",
+  "kind": "organization",
+  "note": "not \"Despar\"",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 87,
+  "files": 10
+ },
+ {
+  "jp": "バドー",
+  "en": "BAD",
+  "kind": "organization",
+  "note": "caps; 犯罪組織バドー = the BAD Crime Syndicate",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 284,
+  "files": 9
+ },
+ {
+  "jp": "血車党",
+  "en": "Blood Wheel Clan",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 192,
+  "files": 10
+ },
+ {
+  "jp": "ダダロイド軍団",
+  "en": "Dadaroid Army",
+  "kind": "organization",
+  "note": "",
+  "verified": false,
+  "count": 6,
+  "files": 2
+ },
+ {
+  "jp": "ダダ星",
+  "en": "planet Dada",
+  "kind": "organization",
+  "note": "ダダ星人 = Dadan(s)",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 41,
+  "files": 4
+ },
+ {
+  "jp": "夜光虫",
+  "en": "Noctiluca",
+  "kind": "organization",
+  "note": "Onibibinba's assassins; gloss once as \"the Noctiluca\"",
+  "verified": false,
+  "count": 59,
+  "files": 3
+ },
+ {
+  "jp": "秘密戦隊ゴレンジャー",
+  "en": "Himitsu Sentai Gorenger",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "ゴレンジャー",
+  "en": "Gorenger(s)",
+  "kind": "organization",
+  "note": "team: \"the Gorengers\"",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 28,
+  "files": 3
+ },
+ {
+  "jp": "イーグル",
+  "en": "EAGLE",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 6,
+  "files": 1
+ },
+ {
+  "jp": "ジャッカー電撃隊",
+  "en": "JAKQ Blitzkrieg Squad",
+  "kind": "organization",
+  "note": "ジャッカー = JAKQ",
+  "verified": false,
+  "count": 15,
+  "files": 4
+ },
+ {
+  "jp": "国際科学特捜隊",
+  "en": "ISSIS",
+  "kind": "organization",
+  "note": "International Science Special Investigation Squad",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "キョーダイン",
+  "en": "Kyodain",
+  "kind": "organization",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 34,
+  "files": 6
+ },
+ {
+  "jp": "アンチショッカー同盟",
+  "en": "Anti-Shocker League",
+  "kind": "organization",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "警視庁",
+  "en": "Metropolitan Police",
+  "kind": "organization",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 4
+ },
+ {
+  "jp": "特別科学捜査室",
+  "en": "Special Science Investigation Unit",
+  "kind": "organization",
+  "note": "K's unit",
+  "verified": false,
+  "count": 4,
+  "files": 2
+ },
+ {
+  "jp": "三大怪人",
+  "en": "Three Grand Mutants",
+  "kind": "organization",
+  "note": "Darom, Baraom, Bishium",
+  "verified": false,
+  "count": 6,
+  "files": 3
+ },
+ {
+  "jp": "光明寺博士",
+  "en": "Dr. Komyoji",
+  "kind": "person",
+  "pron": "he",
+  "note": "creator of Kikaider and 01; 光明寺君 = Komyoji",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 118,
+  "files": 8
+ },
+ {
+  "jp": "緑川博士",
+  "en": "Dr. Midorikawa",
+  "kind": "person",
+  "pron": "he",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 16,
+  "files": 2
+ },
+ {
+  "jp": "三浦博士",
+  "en": "Dr. Miura",
+  "kind": "person",
+  "pron": "they",
+  "note": "",
+  "verified": false,
+  "count": 46,
+  "files": 1
+ },
+ {
+  "jp": "北田博士",
+  "en": "Dr. Kitada",
+  "kind": "person",
+  "pron": "they",
+  "note": "ex-Destron scientist",
+  "verified": false,
+  "count": 31,
+  "files": 2
+ },
+ {
+  "jp": "荒木博士",
+  "en": "Dr. Araki",
+  "kind": "person",
+  "pron": "they",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 27,
+  "files": 2
+ },
+ {
+  "jp": "弥生博士",
+  "en": "Dr. Yayoi",
+  "kind": "person",
+  "pron": "they",
+  "note": "speaks as an old man (washi)",
+  "verified": false,
+  "count": 13,
+  "files": 2
+ },
+ {
+  "jp": "花田博士",
+  "en": "Dr. Hanada",
+  "kind": "person",
+  "pron": "they",
+  "note": "speaks as an old man (washi)",
+  "verified": false,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "葉山博士",
+  "en": "Dr. Hayama",
+  "kind": "person",
+  "pron": "he",
+  "note": "father of Skyzel and Grounzel",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 8,
+  "files": 2
+ },
+ {
+  "jp": "ヘンリー博士",
+  "en": "Dr. Henry",
+  "kind": "person",
+  "pron": "they",
+  "note": "Super-1's mentor",
+  "verified": false,
+  "count": 5,
+  "files": 1
+ },
+ {
+  "jp": "伊藤博士",
+  "en": "Dr. Ito",
+  "kind": "person",
+  "pron": "they",
+  "note": "killed offstage by Tiger-Roid",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "島原刑事",
+  "en": "Detective Shimabara",
+  "kind": "person",
+  "pron": "he",
+  "note": "police; speaker label is 男",
+  "verified": false,
+  "count": 41,
+  "files": 2
+ },
+ {
+  "jp": "マサヒコ",
+  "en": "Masahiko",
+  "kind": "person",
+  "pron": "he",
+  "note": "Amazon's friend; \"Masahiko\" without honorific",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 112,
+  "files": 5
+ },
+ {
+  "jp": "ケンジ",
+  "en": "Kenji",
+  "kind": "person",
+  "pron": "he",
+  "note": "boy in s056 (boku)",
+  "verified": false,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "ミカ",
+  "en": "Mika",
+  "kind": "person",
+  "pron": "she",
+  "note": "little girl in s056; speaks of herself as \"Mika\"",
+  "verified": false,
+  "count": 17,
+  "files": 1
+ },
+ {
+  "jp": "カレン",
+  "en": "Karen",
+  "kind": "person",
+  "pron": "she",
+  "note": "Geisel's daughter",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 53,
+  "files": 9
+ },
+ {
+  "jp": "カギいらずの松",
+  "en": "Matsu the Keyless",
+  "kind": "person",
+  "pron": "he",
+  "note": "burglar; speaker label is 男; 松さん = Matsu",
+  "verified": false,
+  "count": 16,
+  "files": 1
+ },
+ {
+  "jp": "マザー",
+  "en": "Mother",
+  "kind": "person",
+  "pron": "unknown",
+  "note": "K's giant fortress; avoid pronouns",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 24,
+  "files": 4
+ },
+ {
+  "jp": "ガンツ先生",
+  "en": "Gantz-sensei",
+  "kind": "person",
+  "pron": "he",
+  "note": "Robocon's teacher",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 15,
+  "files": 5
+ },
+ {
+  "jp": "シャイン",
+  "en": "Shine",
+  "kind": "person",
+  "pron": "he",
+  "note": "true leader of CRIME",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 16,
+  "files": 4
+ },
+ {
+  "jp": "ディアブル",
+  "en": "Diable",
+  "kind": "person",
+  "pron": "unknown",
+  "note": "Poitrine's old foe",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 16,
+  "files": 2
+ },
+ {
+  "jp": "神様",
+  "en": "Kami-sama",
+  "kind": "person",
+  "pron": "he",
+  "note": "the shrine god who empowers Poitrine",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 22,
+  "files": 7
+ },
+ {
+  "jp": "帝王テラーマクロ",
+  "en": "Emperor Terror Macro",
+  "kind": "person",
+  "pron": "he",
+  "note": "Kaiser Crow's human form",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 3,
+  "files": 3
+ },
+ {
+  "jp": "悪魔元帥",
+  "en": "Marshal Demon",
+  "kind": "person",
+  "pron": "he",
+  "note": "Satan Snake's human form",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "帝王バンバ",
+  "en": "Emperor Banba",
+  "kind": "person",
+  "pron": "he",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 4,
+  "files": 1
+ },
+ {
+  "jp": "ジロー",
+  "en": "Jiro",
+  "kind": "person",
+  "pron": "he",
+  "note": "Kikaider",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 4,
+  "files": 1
+ },
+ {
+  "jp": "サブロー",
+  "en": "Saburo",
+  "kind": "person",
+  "pron": "he",
+  "note": "Hakaider",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "イチロー",
+  "en": "Ichiro",
+  "kind": "person",
+  "pron": "he",
+  "note": "01",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "長老バゴー",
+  "en": "Elder Bago",
+  "kind": "person",
+  "pron": "unknown",
+  "note": "",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "ブラックサン",
+  "en": "Black Sun",
+  "kind": "person",
+  "pron": "he",
+  "note": "Gorgom's name for Kamen Rider Black",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 67,
+  "files": 8
+ },
+ {
+  "jp": "火の山仮面",
+  "en": "Volcano Mask",
+  "kind": "person",
+  "pron": "he",
+  "note": "= General Magman",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 72,
+  "files": 3
+ },
+ {
+  "jp": "Ｘライダー",
+  "en": "X-Rider",
+  "kind": "person",
+  "pron": "he",
+  "note": "= Kamen Rider X",
+  "verified": false,
+  "count": 16,
+  "files": 3
+ },
+ {
+  "jp": "ネオガッタイダー",
+  "en": "Neo Gattaider",
+  "kind": "person",
+  "pron": "unknown",
+  "note": "",
+  "verified": false,
+  "count": 13,
+  "files": 1
+ },
+ {
+  "jp": "ニセビジンダー",
+  "en": "Fake Bijinder",
+  "kind": "person",
+  "pron": "unknown",
+  "note": "",
+  "verified": false,
+  "count": 21,
+  "files": 2
+ },
+ {
+  "jp": "エースキラー",
+  "en": "Ace Killer",
+  "kind": "person",
+  "pron": "unknown",
+  "note": "quiz answer",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "３２６号",
+  "en": "No. 326",
+  "kind": "person",
+  "pron": "he",
+  "note": "Dogma Fighter, hero of s056 (boku)",
+  "verified": false,
+  "count": 21,
+  "files": 1
+ },
+ {
+  "jp": "２５３号",
+  "en": "No. 253",
+  "kind": "person",
+  "pron": "they",
+  "note": "326's gruff senior",
+  "verified": false,
+  "count": 16,
+  "files": 1
+ },
+ {
+  "jp": "３５号",
+  "en": "No. 35",
+  "kind": "person",
+  "pron": "they",
+  "note": "Desper Soldier, lead of s116",
+  "verified": false,
+  "count": 30,
+  "files": 2
+ },
+ {
+  "jp": "２５６号",
+  "en": "No. 256",
+  "kind": "person",
+  "pron": "they",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "９２９号",
+  "en": "No. 929",
+  "kind": "person",
+  "pron": "they",
+  "note": "",
+  "verified": false,
+  "count": 6,
+  "files": 1
+ },
+ {
+  "jp": "作戦本部",
+  "en": "HQ",
+  "kind": "place",
+  "note": "also a speaker label",
+  "verified": false,
+  "count": 54,
+  "files": 22
+ },
+ {
+  "jp": "採石場",
+  "en": "Quarry",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 73,
+  "files": 43
+ },
+ {
+  "jp": "街",
+  "en": "Town",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 237,
+  "files": 32
+ },
+ {
+  "jp": "洞くつ",
+  "en": "Cave",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 180,
+  "files": 28
+ },
+ {
+  "jp": "浄水場",
+  "en": "Water Plant",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 44,
+  "files": 6
+ },
+ {
+  "jp": "廃工場",
+  "en": "Abandoned Factory",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 26,
+  "files": 13
+ },
+ {
+  "jp": "海岸",
+  "en": "Coast",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 19,
+  "files": 10
+ },
+ {
+  "jp": "海辺",
+  "en": "Seaside",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 6,
+  "files": 6
+ },
+ {
+  "jp": "草原",
+  "en": "Grassland",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 12,
+  "files": 4
+ },
+ {
+  "jp": "森",
+  "en": "Forest",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 38,
+  "files": 6
+ },
+ {
+  "jp": "異次元空間",
+  "en": "Alternate Dimension",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 19,
+  "files": 3
+ },
+ {
+  "jp": "秘密基地",
+  "en": "Secret Base",
+  "kind": "place",
+  "note": "X秘密基地 = X Secret Base",
+  "verified": false,
+  "count": 200,
+  "files": 52
+ },
+ {
+  "jp": "司令室",
+  "en": "Command Room",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 36,
+  "files": 10
+ },
+ {
+  "jp": "補給基地",
+  "en": "Supply Base",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 2
+ },
+ {
+  "jp": "前線基地",
+  "en": "Forward Base",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 19,
+  "files": 3
+ },
+ {
+  "jp": "臨海公園",
+  "en": "Seaside Park",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "小学校",
+  "en": "Elementary School",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 20,
+  "files": 5
+ },
+ {
+  "jp": "城北小学校",
+  "en": "Johoku Elementary",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "デスパーシティ",
+  "en": "Desper City",
+  "kind": "place",
+  "note": "",
+  "source": "sibling glossary (approved)",
+  "verified": true,
+  "count": 47,
+  "files": 7
+ },
+ {
+  "jp": "クライシス要塞",
+  "en": "Crisis Fortress",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 3,
+  "files": 3
+ },
+ {
+  "jp": "クライム要塞島",
+  "en": "CRIME Fortress Island",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 3,
+  "files": 2
+ },
+ {
+  "jp": "クライム臨時本部",
+  "en": "CRIME Temporary HQ",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 1
+ },
+ {
+  "jp": "黒十字要塞",
+  "en": "Black Cross Fortress",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 14,
+  "files": 1
+ },
+ {
+  "jp": "飛行基地アラワシ",
+  "en": "Flying Base Arawashi",
+  "kind": "place",
+  "note": "アラワシ = Arawashi",
+  "verified": false,
+  "count": 11,
+  "files": 2
+ },
+ {
+  "jp": "ベース円盤",
+  "en": "Base Saucer",
+  "kind": "place",
+  "note": "the Kyodain's flying base",
+  "source": "fan wiki / Wikipedia",
+  "verified": true,
+  "count": 47,
+  "files": 2
+ },
+ {
+  "jp": "怪魔界",
+  "en": "Kaima World",
+  "kind": "place",
+  "note": "sibling renders kaima as Kaima",
+  "verified": false,
+  "count": 26,
+  "files": 5
+ },
+ {
+  "jp": "石田屋敷",
+  "en": "Ishida Manor",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 1
+ },
+ {
+  "jp": "コウモリ山",
+  "en": "Mt. Komori",
+  "kind": "place",
+  "note": "\"bat mountain\"",
+  "verified": false,
+  "count": 9,
+  "files": 2
+ },
+ {
+  "jp": "影の森",
+  "en": "Forest of Shadows",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 9,
+  "files": 2
+ },
+ {
+  "jp": "竹内ビル",
+  "en": "Takeuchi Building",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 3,
+  "files": 1
+ },
+ {
+  "jp": "亜空ビル",
+  "en": "Aku Building",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 3,
+  "files": 1
+ },
+ {
+  "jp": "七曲り谷",
+  "en": "Nanamagari Valley",
+  "kind": "place",
+  "note": "also spelled 七曲がり谷",
+  "verified": false,
+  "count": 7,
+  "files": 1
+ },
+ {
+  "jp": "魔人峠",
+  "en": "Majin Pass",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 10,
+  "files": 3
+ },
+ {
+  "jp": "魔神湖",
+  "en": "Lake Majin",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 11,
+  "files": 2
+ },
+ {
+  "jp": "富士山",
+  "en": "Mt. Fuji",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 35,
+  "files": 3
+ },
+ {
+  "jp": "筑波山",
+  "en": "Mt. Tsukuba",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 7,
+  "files": 1
+ },
+ {
+  "jp": "阿蘇山",
+  "en": "Mt. Aso",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 2,
+  "files": 2
+ },
+ {
+  "jp": "海山市",
+  "en": "Umiyama City",
+  "kind": "place",
+  "note": "reading not settled",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "奇岩島",
+  "en": "Kigan Island",
+  "kind": "place",
+  "note": "reading not settled",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "霧が崎灯台",
+  "en": "Kirigasaki Lighthouse",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 8,
+  "files": 1
+ },
+ {
+  "jp": "東都美術館",
+  "en": "Toto Art Museum",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 17,
+  "files": 1
+ },
+ {
+  "jp": "国際宇宙開発研究所",
+  "en": "Int'l Space Development Institute",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 11,
+  "files": 3
+ },
+ {
+  "jp": "国際宇宙開発局",
+  "en": "Int'l Space Development Bureau",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 10,
+  "files": 2
+ },
+ {
+  "jp": "原子力研究所",
+  "en": "Nuclear Research Institute",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 4,
+  "files": 3
+ },
+ {
+  "jp": "食糧問題研究所",
+  "en": "Food Research Institute",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 1,
+  "files": 1
+ },
+ {
+  "jp": "インカ帝国",
+  "en": "Inca Empire",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 3,
+  "files": 3
+ },
+ {
+  "jp": "ツタン王国",
+  "en": "Kingdom of Tutan",
+  "kind": "place",
+  "note": "",
+  "verified": false,
+  "count": 20,
+  "files": 1
+ },
+ {
+  "jp": "プレアデス星団",
+  "en": "the Pleiades",
+  "kind": "place",
+  "note": "home of Machineman",
+  "verified": false,
+  "count": 3,
+  "files": 2
+ },
+ {
+  "jp": "アイビー星",
+  "en": "planet Ivy",
+  "kind": "place",
+  "note": "アイビー星人 = Ivian",
+  "verified": false,
+  "count": 4,
+  "files": 2
+ },
+ {
+  "jp": "Ｂ５２暗黒星",
+  "en": "Dark Nebula B-52",
+  "kind": "place",
+  "note": "script: 暗黒星団 / 暗黒星雲, one rendering",
+  "verified": false,
+  "count": 6,
+  "files": 5
+ }
+]
