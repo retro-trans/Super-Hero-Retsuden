@@ -42,13 +42,12 @@ def main():
             names = {i.filename.replace("\\", "/"): i.filename for i in z.infolist() if not i.is_dir()}
             extra = set(names) - {n + ".xdelta" for n in changed}
             assert {n + ".xdelta" for n in changed} <= set(names) and extra <= {"bootsector/IP.BIN"}, f"unexpected members {sorted(extra)}"
-            for n in sorted(names):
-                d = z.read(names[n])
-                if n.endswith(".xdelta"): assert d[:3] == b"\xd6\xc3\xc4", n + " is not a delta"
-                else: assert d == ip[1], "boot sector differs from the build"
+            assert ip[0] == ip[1], "the boot sector changed: the patch would have to carry it"
+            for n in sorted(set(names) - extra):                                             # the engine adds the original boot sector: game data, not needed
+                d = z.read(names[n]); assert d[:3] == b"\xd6\xc3\xc4", n + " is not a delta"
                 i = zipfile.ZipInfo(n, (1980, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; i.external_attr = 0o100644 << 16; w.writestr(i, d)
             w.comment = json.dumps(meta, sort_keys=True, separators=(",", ":")).encode()
-        assert dcp.inspect_patch(part)["metadata"] == meta; say(f"{pack.name}: {part.stat().st_size:,} bytes")
+        assert dcp.inspect_patch(part)["metadata"] == meta and dcp.inspect_patch(part)["members"] == len(changed); say(f"{pack.name}: {part.stat().st_size:,} bytes")
         proof = dict(patch=pack.name, bytes=part.stat().st_size, sha256=sha(part), changed_files={n: [A[n], B[n]] for n in changed},
                      boot_sector_changed=[i for i in range(len(ip[0])) if ip[0][i] != ip[1][i]][:20], metadata=meta, applied={})
         for f in a.formats.split(","):
